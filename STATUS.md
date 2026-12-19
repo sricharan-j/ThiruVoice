@@ -1,4 +1,28 @@
-# ThiruVoice · Milestone 3
+# ThiruVoice · Local search pilot
+
+The development pilot now ranks scenario guides locally using phrase, goal and
+alias evidence. Direct numbers and literal Tamil lines are resolved first.
+Production still serves only original verses because no guides have completed
+human review. The wider 24-guide draft set remains excluded.
+
+## Try the pilot
+
+Run `npm ci`, then `npm run dev`. Try “I am not angry, just embarrassed”,
+“naan thappa pesiten”, “avan enna kalaichan” and “கோபத்தை எப்படி அடக்குவது?”.
+An unrelated question should return no match. Clear session to remove the
+in-memory conversation. Saved verse IDs remain until removed separately.
+
+## Verification
+
+Node 24 local ranking smoke checks passed for the five multilingual examples
+and an unrelated question. `git diff --check` passed. Full npm tests, typecheck,
+build and browser tests remain pending because package installation failed
+with DNS ENOTFOUND for registry.npmjs.org. Run `npm test`, `npm run build` and
+`npm run test:e2e` once dependencies are available.
+
+## Previous milestone
+
+## ThiruVoice · Milestone 3
 
 The browser can look up all 1,330 Tamil Kurals by number. The [data report](data/REPORT.md) contains sources, rights findings, a JSON example, the comparison method and reproduction steps. No online inference, database, deployment or Milestone 4 matching was added.
 

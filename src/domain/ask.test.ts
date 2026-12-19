@@ -59,4 +59,17 @@ describe('Milestone 1 fixtures', () => {
       replyLanguage: 'ta',
     })).toMatchObject({ kind: 'answer', guideId: '151-repeat', replyStyle: 'tanglish' })
   })
+
+  it('routes a repeated incident and respects a new goal', async () => {
+    const context = { previousVerseId: 151, previousGoal: 'set-boundary', replyLanguage: 'en' } as const
+    expect(await ask({ ...context, text: 'what if he repeats it?' }))
+      .toMatchObject({ kind: 'answer', guideId: '151-repeat' })
+    expect(await ask({ ...context, text: 'naan thappa pesiten' }))
+      .toMatchObject({ kind: 'answer', guideId: '129-repair' })
+  })
+
+  it('finds a literal line outside the pilot without inventing guidance', async () => {
+    expect(await ask({ text: book[598]!.line1, replyLanguage: 'ta' }))
+      .toMatchObject({ kind: 'answer', verseId: 599, mode: 'verse', guideId: null })
+  })
 })

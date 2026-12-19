@@ -30,3 +30,8 @@ export function verseById(id: VerseId): Verse {
   if (!verse) throw new RangeError('Unknown Kural number')
   return verse
 }
+
+export function findLiteralVerse(normalized: string, normalize: (text: string) => string): Verse | undefined {
+  if (!normalized) return undefined
+  return book.find(({ line1, line2 }) => [line1, line2, `${line1} ${line2}`].some((line) => normalize(line) === normalized))
+}
