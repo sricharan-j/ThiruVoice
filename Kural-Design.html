@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Between Lines · A Thirukkural design study</title>
+<style>
+:root{--paper:#faf7ef;--ink:#173c32;--clay:#a23f26;--muted:#52645c;--rule:#d9d6c8;--serif:Georgia,'Times New Roman',serif;--ta:'Noto Serif Tamil','Nirmala UI',Latha,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'Segoe UI',Arial,sans-serif}button,textarea{font:inherit;color:inherit}button{background:none;border:0;padding:0;cursor:pointer;min-height:44px;transition:color .18s,background .18s}button:hover,a:hover{color:var(--clay)}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #ce7347;outline-offset:3px}a{color:inherit;text-underline-offset:4px}h1,h2,p,blockquote{margin:0}main,header,footer{width:min(90%,1130px);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:16px}header{min-height:90px;border-bottom:1px solid var(--rule)}.brand{display:flex;align-items:center;gap:12px;font: bold 26px var(--serif);letter-spacing:-1px}.mark{display:grid;grid-template-columns:repeat(4,5px);gap:3px;transform:skew(-17deg)}.mark i{background:var(--clay);height:11px;border-radius:1px}.mark i:nth-child(n+5){transform:translateX(4px)}.nav{display:flex;gap:26px;align-items:center;font-size:14px}.nav button{font-weight:600}.quiet{color:var(--muted);font-size:14px}.eyebrow{color:var(--clay);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:2px;line-height:1.5}.home{display:grid;grid-template-columns:1.48fr 1fr;gap:8%;align-items:center;padding:clamp(48px,7vw,94px) 0}.hero h1{font:normal clamp(48px,5.6vw,83px)/1.1 var(--serif);letter-spacing:-.055em;margin:17px 0}.hero h1 em{color:var(--clay);font-weight:400}.intro{color:var(--muted);max-width:485px;font-size:18px}.composer{margin:29px 0 24px;background:#fffef9;border:1px solid #c5c9b9;border-radius:18px;padding:18px;box-shadow:0 8px 24px #3d453508}.composer:focus-within{border-color:var(--ink)}textarea{background:none;display:block;width:100%;border:0;resize:vertical;min-height:75px;padding:4px 3px;font-size:17px;line-height:1.55}textarea::placeholder{color:#6c746b}.primary{background:var(--ink);padding:12px 20px;color:white;border-radius:50px;font-weight:600;font-size:15px}.primary:hover{background:#28594b;color:white}.primary span{margin-left:12px}.composer .quiet{font-size:13px}.examples{display:grid;margin-top:10px}.choice{text-align:left;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:16px}.choice span{color:var(--clay);font-size:20px}.cover{position:relative;isolation:isolate;background:#143f36;color:#f9f3dc;min-height:490px;border-radius:200px 200px 9px 9px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:42px 24px;text-align:center}.sun{position:absolute;z-index:-3;top:14%;left:32%;width:36%;aspect-ratio:1;border-radius:100%;background:repeating-linear-gradient(0deg,#f4b277 0 3px,#ed9c60 3px 4px)}.hill{position:absolute;z-index:-2;border-radius:50%;width:150%;height:56%;top:37%;left:-58%;transform:rotate(16deg);background:repeating-radial-gradient(ellipse at center,#50816a 0 2px,#386958 2px 4px)}.h2{top:40%;left:3%;transform:rotate(-23deg);background:repeating-radial-gradient(ellipse at center,#275849 0 3px,#346956 3px 5px)}.h3{left:-42%;top:51%;transform:rotate(7deg);background:#143f36;width:173%;height:80%}.cover .eyebrow{color:#f3bda1;margin-bottom:14px}.cover h2{font:normal 30px/1.75 var(--ta)}.cover p{font:italic 23px/1.35 var(--serif);max-width:280px;margin:6px 0 13px}.cover button{color:#fff9dd;text-decoration:underline;text-underline-offset:6px;font-size:14px}.cover button:hover{color:#f2b693}footer{border-top:1px solid var(--rule);padding:20px 0 32px;color:var(--muted);font-size:13px;flex-wrap:wrap}.reading{width:min(100%,740px);margin:30px auto 64px}.reading h1{font:normal clamp(36px,4vw,50px)/1.17 var(--serif);letter-spacing:-.035em;margin:18px 0}.reading .row{flex-wrap:wrap}.context{margin:10px 0 22px;border-left:2px solid #ba7356;padding-left:15px;color:var(--muted);overflow-wrap:anywhere;white-space:pre-line}.verse{background:#173c32;color:#fff9eb;padding:28px 32px;border-radius:12px}.verse .eyebrow{color:#ffbe98}.verse blockquote{font:normal clamp(19px,2.3vw,25px)/1.85 var(--ta);margin:20px 0;overflow-wrap:anywhere}.verse button,.verse a{font-size:14px;color:#fff9eb}.verse button:hover,.verse a:hover{color:#ffbe98}.prose{margin-top:24px;font-size:18px}.prose p,.reply p{margin-top:7px}.reply{margin:24px 0;padding:18px 22px;border-left:3px solid var(--clay);background:#f3ecdf;font:normal 22px/1.5 var(--serif)}.reading .composer{margin-top:24px}.reading .composer textarea{min-height:54px}.reading h1:focus{outline:none}.reading .choice{width:100%}.saved{padding:14px 0;border-bottom:1px solid var(--rule)}.saved button{text-align:left}.saved span{font-family:var(--ta);font-size:17px}.saved .quiet{color:var(--clay)}.reading .nav{justify-content:space-between}.reading .intro{max-width:none;margin:20px 0}.tertiary{font-size:14px;color:var(--clay);font-weight:600}.empty{margin:24px 0}.notice{padding:12px 0;font-size:14px;color:var(--clay)}[hidden]{display:none!important}
+@media(max-width:850px){.home{gap:5%;grid-template-columns:1.25fr 1fr}.cover{min-height:440px}.intro{font-size:16px}.composer{padding:14px}.composer .row{gap:8px}.composer .quiet{font-size:12px}.primary{padding:11px 14px}.nav{gap:16px}}
+@media(max-width:720px){.home{display:block;padding:38px 0}.cover{margin:44px auto 0;max-width:380px}header{min-height:74px}.brand{font-size:22px;gap:9px}.nav{font-size:13px;gap:13px}.hero h1{font-size:clamp(39px,10vw,58px)}.composer{margin:22px 0}.verse{padding:21px 18px}.reading{margin:18px auto 36px}.reading .row{gap:8px}.reply{font-size:20px}.choice{font-size:15px}.composer .quiet{max-width:106px}.reading h1{font-size:33px}.prose{font-size:17px}.mark{gap:2px;grid-template-columns:repeat(4,4px)}.mark i{height:9px}.cover h2{font-size:26px}.nav .optional{display:none}}
+@media(max-width:370px){.brand{font-size:19px}.primary span{display:none}.nav{gap:10px}.composer .row{flex-wrap:wrap}.primary{font-size:14px}.reading .row{align-items:flex-start}}
+</style>
+</head>
+<body>
+<header><button class="brand" data-act="home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Between Lines</button><nav class="nav"><button data-act="home">Ask</button><button data-act="saved" id="savedLabel">Saved</button></nav></header>
+<main id="app"></main>
+<footer><span>Design study · Three Kurals · No live AI</span><span>Questions stay in this tab. Only saved verse numbers persist where supported.</span></footer>
+<script>
+const $=id=>document.getElementById(id);
+const app=$('app');
+const verses={
+305:{title:'Before you reply',ta:'வெகுளாமை',chapter:'வெகுளாமை',lines:['தன்னைத்தான் காக்கின் சினங்காக்க காவாக்கால்','தன்னையே கொல்லுஞ் சினம்.'],meaning:'Guard yourself by keeping anger in check. Left unchecked, it can hurt the very person who feels it.',simple:'உன்னைக் காத்துக்கொள்ள விரும்பினால் கோபத்தைக் கட்டுப்படுத்து. இல்லையெனில் அந்தக் கோபமே உனக்குத் தீங்கு செய்யும்.',why:'You can still tell your friend the joke hurt. Give yourself a moment to choose the words before you send anything.',reply:'That joke hurt. Please don’t bring it up in front of everyone again.',casual:'Nee apdi sonnadhu hurt aachu. Inime ellar munnadiyum apdi pesa vendam, seriyaa?',more:[['What if staying quiet makes me look weak?',151],['I already said something hurtful.',129]]},
+151:{title:'When a joke hurts',ta:'பொறையுடைமை',chapter:'பொறை_உடைமை',lines:['அகழ்வாரைத் தாங்கும் நிலம்போலத் தம்மை','இகழ்வார்ப் பொறுத்தல் தலை.'],meaning:'The earth supports even those who dig into it. The verse praises the strength it takes to bear an insult with patience.',simple:'தன்னைத் தோண்டுபவரையும் நிலம் தாங்குகிறது. அதுபோல் தன்னை இகழ்பவரைப் பொறுத்துக்கொள்வது சிறந்த பண்பு.',why:'You can choose a calm response and still draw a line. Tell your friend privately what you want them to stop doing.',reply:'I know you meant it as a joke. Please leave me out of jokes like that.',casual:'Nee joke-ku sonna nu theriyum. Aana enakku adhu pidikkala. Inime apdi pannaadha.',more:[['What if they keep doing it?','repeat'],['I’m too angry to talk right now.',305]]},
+129:{title:'After harsh words',ta:'அடக்கமுடைமை',chapter:'அடக்கம்_உடைமை',lines:['தீயினாற் சுட்டபுண் உள்ளாறும் ஆறாதே','நாவினாற் சுட்ட வடு.'],meaning:'A burn can heal while the mark left by a hurtful word may stay with someone.',simple:'தீயால் ஏற்பட்ட காயம் ஆறிவிடும். ஆனால் கடுமையான சொற்கள் ஏற்படுத்திய மனக்காயம் நீண்ட காலம் இருக்கலாம்.',why:'If you snapped back, start by naming what you said and owning the hurt. Give the other person room to answer.',reply:'I’m sorry I called you that. It was hurtful, and I shouldn’t have said it.',casual:'Naan apdi pesirukka koodadhu. Unna hurt panniten. Sorry.',more:[['Can I apologise and still set a boundary?',151],['How do I avoid snapping next time?',305]]}
+};
+const samples=['Avan ellar munadiyum enna kalaichan. Semma kovama irukku.','எனக்குக் கோபமாக இருக்கு. என்ன செய்வது?','I snapped at a friend. How can I make it right?'];
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const verseLink=v=>'https://ta.wikisource.org/wiki/திருக்குறள்,_மூலம்/'+v.chapter;
+let state={page:'home',q:'',id:0},historyStack=[],saved=[],inMemory=false;
+try{const ids=JSON.parse(localStorage.getItem('bl-saves')||'[]');saved=ids.filter(n=>[305,151,129].includes(n))}catch{inMemory=true}
+function go(page,q='',id=0,extra={}){historyStack.push({...state});state={page,q,id,...extra};render()}
+function choice(label,action){return '<button class="choice" data-act="'+action+'">'+esc(label)+'<span aria-hidden="true">↗</span></button>'}
+function composer(follow=false){return '<form class="composer"><textarea id="question" aria-label="'+(follow?'Follow-up question':'Describe your situation')+'" maxlength="500" rows="'+(follow?'2':'3')+'" placeholder="'+(follow?'Ask another question…':'A friend made fun of me in front of everyone…')+'" required></textarea><div class="row"><span class="quiet">English · தமிழ் · Tanglish</span><button type="submit" class="primary">'+(follow?'Ask more':'Find a Kural')+' <span aria-hidden="true">→</span></button></div></form>'}
+function match(raw,previous=0){
+ const q=raw.toLowerCase().normalize('NFC').trim().replace(/[?!.,]/g,' ');
+ const n=q.match(/^(?:kural\s*|குறள்\s*)?#?(305|151|129)\s*$/);if(n)return +n[1];
+ if(previous&&/tanglish|casual/.test(q))return 'casual';
+ if(previous&&/again|repeat|keeps? doing|thirumba|மறுபடி/.test(q))return 'repeat';
+ if(/snapped|already (said|insulted)|i insulted|apolog|sorry|regret|thappa pes|hurt my friend|திட்டிவிட்டேன்|காயப்படுத்தி/.test(q))return 129;
+ const anger=/angry|anger|mad at|furious|kovam|kobam|கோப|சினம்|harsh|snap/.test(q)&&!/not angry|not mad/.test(q);
+ const hurt=/insult|joke|humiliat|weak|laugh|teas|mock|made fun|kalaich|kalai[ch]|hurt me|embar[r]?ass|கிண்டல்|அவமான/.test(q);
+ return anger&&hurt?'clarify':anger?305:hurt?151:'miss'
+}
+function ask(raw){const q=raw.trim();if(!q)return;const m=match(q,state.id);
+ if(typeof m==='number')go('read',q,m);
+ else if(m==='casual')go('read',q,state.id,{casual:true,repeat:state.repeat});
+ else if(m==='repeat')go('read',q,151,{repeat:true});
+ else go(m,q)}
+function render(){
+ const {page,q,id,casual,repeat,simple}=state,v=verses[id];
+ $('savedLabel').textContent='Saved'+(saved.length?' ('+saved.length+')':'');
+ const nav='<div class="nav"><button data-act="back">← Back</button><button data-act="home" class="tertiary">Clear & start over</button></div>';
+ let body='';
+ if(page==='home'){
+ body='<section class="home"><div class="hero"><p class="eyebrow">A guide to the Thirukkural</p><h1>What <em>happened?</em></h1><p class="intro">Tell it in your own words. Find a couplet that speaks to the moment and a way to respond.</p>'+composer()+'<p class="eyebrow">Try a situation</p><div class="examples">'+samples.map((s,i)=>choice(s,'sample'+i)).join('')+'</div></div><aside class="cover"><div aria-hidden="true" class="sun"></div><div aria-hidden="true" class="hill"></div><div aria-hidden="true" class="hill h2"></div><div aria-hidden="true" class="hill h3"></div><div class="eyebrow">Kural 305 · On anger</div><h2 lang="ta">சினங்காக்க</h2><p>“What am I protecting when I hold back?”</p><button data-act="305">Read the couplet ↗</button></aside></section>'
+ }else{
+ body='<section class="reading">'+nav+(q?'<p class="context">'+esc(q)+'</p>':'');
+ if(page==='saved'){
+ body+='<h1>Saved Kurals</h1>'+(saved.length?saved.map(n=>'<div class="saved row"><button data-act="'+n+'">'+n+' · '+verses[n].title+'<br><span lang="ta">'+verses[n].lines[0]+'</span></button><button class="quiet" data-act="del'+n+'">Remove</button></div>').join(''):'<p class="empty">Save a couplet to come back to it here.</p><button class="primary" data-act="home">Find a Kural</button>')+(inMemory?'<p class="notice">Storage is unavailable. Saves last for this tab only.</p>':'')
+ }else if(page==='clarify'||page==='miss'){
+ body+='<h1>'+(page==='clarify'?'What would help right now?':'I couldn’t place that one.')+'</h1><p class="intro">'+(page==='clarify'?'Being laughed at can sting. Pick the part you want to deal with first.':'This small demo covers anger, handling an insult and making amends. Try one of these, or change your question.')+'</p>'+choice('I need to cool down.',305)+choice('I want to respond without losing my dignity.',151)+choice('I already hurt someone with my words.',129)+composer(true)
+ }else{
+ const reply=repeat?(casual?'Idha pathi naan already sonnen. Ippadi pesina naan inga irukka maaten.':'I’ve asked you to stop. If it keeps happening, I’m going to leave the conversation.'):(casual?v.casual:v.reply);
+ const why=repeat?'If it keeps happening, step away and tell someone you trust. You can be patient and still protect yourself from repeated ridicule.':v.why;
+ body+='<h1>'+(repeat?'When it keeps happening':v.title)+'</h1><div class="verse"><div class="row"><div class="eyebrow">Kural '+id+' · <span lang="ta" style="letter-spacing:normal">'+v.ta+'</span></div><button data-act="save" aria-pressed="'+saved.includes(id)+'">'+(saved.includes(id)?'✓ Saved':'＋ Save verse')+'</button></div><blockquote lang="ta">'+v.lines.join('<br>')+'</blockquote><div class="row"><a href="'+verseLink(v)+'" target="_blank" rel="noopener noreferrer">Tamil Wikisource ↗</a><button data-act="simple">'+(simple?'English meaning':'எளிய தமிழ்')+'</button></div></div>'+(inMemory?'<p class="notice">Storage unavailable. Saves last for this tab only.</p>':'')+'<div class="prose"><div class="eyebrow">Plain meaning</div><p lang="'+(simple?'ta':'en')+'">'+(simple?v.simple:v.meaning)+'</p></div><div class="prose"><div class="eyebrow">For your situation</div><p>'+why+'</p></div><div class="reply"><div class="eyebrow">A line you could use</div><p>“'+reply+'”</p><button class="tertiary" data-act="casual">'+(casual?'Show in English':'Say it in Tanglish')+'</button></div><div class="eyebrow">Take it further</div>'+(repeat?choice('How do I stay calm?',305)+choice('I said something hurtful too.',129):v.more.map(([l,a])=>choice(l,a)).join(''))+composer(true)
+ }
+ body+='</section>'
+ }
+ app.innerHTML=body;
+ if($('question'))$('question').value=state.draft||'';
+ const h=app.querySelector('h1');h.tabIndex=-1;h.focus({preventScroll:true});window.scrollTo(0,0)
+}
+function redraw(button){const y=window.scrollY;render();app.querySelector('[data-act="'+button+'"]')?.focus({preventScroll:true});window.scrollTo(0,y)}
+document.addEventListener('click',e=>{
+ const button=e.target.closest('button[data-act]');if(!button)return;const act=button.dataset.act;
+ if(act==='home'){state={page:'home',q:'',id:0};historyStack=[];render()}
+ else if(act==='back'){state=historyStack.pop()||{page:'home',q:'',id:0};render()}
+ else if(act==='saved'){if(state.page!=='saved')go('saved')}
+ else if(act.startsWith('sample')){$('question').value=state.draft=samples[+act.slice(6)];$('question').focus()}
+ else if(act==='simple'||act==='casual'){state[act]=!state[act];redraw(act)}
+ else if(act==='save'||act.startsWith('del')){
+ const id=act==='save'?state.id:+act.slice(3);saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];try{localStorage.setItem('bl-saves',JSON.stringify(saved))}catch{inMemory=true}redraw(act)}
+ else if(act==='repeat')go('read','What if they keep doing it?',151,{repeat:true});
+ else if([305,151,129].includes(+act))go('read',button.classList.contains('choice')?button.firstChild.textContent:'',+act)
+});
+app.addEventListener('input',e=>{if(e.target.id==='question')state.draft=e.target.value});
+app.addEventListener('submit',e=>{e.preventDefault();ask($('question').value)});
+app.addEventListener('keydown',e=>{if(e.target.id==='question'&&e.key==='Enter'&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229){e.preventDefault();ask(e.target.value)}});
+render();
+</script></body></html>

@@ -1,0 +1,1502 @@
+[
+  {
+    "id": 34,
+    "kind": "text",
+    "upstream": [
+      "மனத்துக்கண் மாசிலன் ஆதல் அனைத்தறன்",
+      "ஆகுல நீர பிற."
+    ],
+    "reference": [
+      "மனத்துக்கண் மாசிலன் ஆதல் அனைத்துஅறன்",
+      "ஆகுல நீர பிற."
+    ],
+    "madurai": "wikisource",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 39,
+    "kind": "spacing",
+    "upstream": [
+      "அறத்தான் வருவதே இன்பம் மற்றெல்லாம்",
+      "புறத்த புகழும் இல."
+    ],
+    "reference": [
+      "அறத்தான் வருவதே இன்பம்மற் றெல்லாம்",
+      "புறத்த புகழும் இல."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 42,
+    "kind": "spacing",
+    "upstream": [
+      "துறந்தார்க்கும் துவ்வாதவர்க்கும் இறந்தார்க்கும்",
+      "இல்வாழ்வான் என்பான் துணை."
+    ],
+    "reference": [
+      "துறந்தார்க்கும் துவ்வா தவர்க்கும் இறந்தார்க்கும்",
+      "இல்வாழ்வான் என்பான் துணை."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 46,
+    "kind": "punctuation",
+    "upstream": [
+      "அறத்தாற்றின் இல்வாழ்க்கை ஆற்றின் புறத்தாற்றில்",
+      "போஒய்ப் பெறுவ தெவன்?"
+    ],
+    "reference": [
+      "அறத்தாற்றின் இல்வாழ்க்கை ஆற்றின் புறத்தாற்றில்",
+      "போஒய்ப் பெறுவ தெவன்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 49,
+    "kind": "text",
+    "upstream": [
+      "அறனெனப் பட்டதே இல்வாழ்க்கை அஃதும்",
+      "பிறன்பழிப்ப தில்லாயின் நன்று."
+    ],
+    "reference": [
+      "அறன்எனப் பட்டதே இல்வாழ்க்கை அஃதும்",
+      "பிறன்பழிப்ப தில்லாயின் நன்று."
+    ],
+    "madurai": "wikisource",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 50,
+    "kind": "text",
+    "upstream": [
+      "வையத்துள் வாழ்வாங்கு வாழ்பவன் வான்உறையும்",
+      "தெய்வத்துள் வைக்கப் படும்."
+    ],
+    "reference": [
+      "வையத்துள் வாழ்வாங்கு வாழ்பவன் வானுறையும்",
+      "தெய்வத்துள் வைக்கப் படும்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 53,
+    "kind": "punctuation",
+    "upstream": [
+      "இல்லதென் இல்லவள் மாண்பானால் உள்ளதென்",
+      "இல்லவள் மாணாக் கடை?"
+    ],
+    "reference": [
+      "இல்லதென் இல்லவள் மாண்பானால் உள்ளதென்",
+      "இல்லவள் மாணாக் கடை."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 60,
+    "kind": "spacing",
+    "upstream": [
+      "மங்கலம் என்ப மனைமாட்சி மற்று அதன்",
+      "நன்கலம் நன்மக்கட் பேறு."
+    ],
+    "reference": [
+      "மங்கலம் என்ப மனைமாட்சி மற்றுஅதன்",
+      "நன்கலம் நன்மக்கட் பேறு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 67,
+    "kind": "text",
+    "upstream": [
+      "தந்தை மகற்காற்றும் நன்றி அவையத்து",
+      "முந்தி இருப்பச் செயல்."
+    ],
+    "reference": [
+      "தந்தை மகற்காற்று நன்றி அவையத்து",
+      "முந்தி இருப்பச் செயல்."
+    ],
+    "madurai": "wikisource",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 70,
+    "kind": "spacing",
+    "upstream": [
+      "மகன்தந்தைக்கு ஆற்றும் உதவி இவன்தந்தை",
+      "என்நோற்றான் கொல் எனும் சொல்."
+    ],
+    "reference": [
+      "மகன்தந்தைக்கு ஆற்றும் உதவி இவன்தந்தை",
+      "என்நோற்றான் கொல்எனும் சொல்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 74,
+    "kind": "text",
+    "upstream": [
+      "அன்புஈனும் ஆர்வம் உடைமை அதுஈனும்",
+      "நண்பு என்னும் நாடாச் சிறப்பு."
+    ],
+    "reference": [
+      "அன்புஈனும் ஆர்வம் உடைமை அதுஈனும்",
+      "நண்பென்னும் நாடாச் சிறப்பு."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 82,
+    "kind": "text",
+    "upstream": [
+      "விருந்து புறத்ததாத் தானுண்டல் சாவா",
+      "மருந்தெனினும் வேண் டற்பாற் றன்று."
+    ],
+    "reference": [
+      "விருந்து புறத்ததாத் தானுண்டல் சாவா",
+      "மருந்தெனினும் வேண்டாற்பாற் றன்று."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 90,
+    "kind": "text",
+    "upstream": [
+      "மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து",
+      "நோக்கக் குநழ்யும் விருந்து."
+    ],
+    "reference": [
+      "மோப்பக் குழையும் அனிச்சம் முகந்திரிந்து",
+      "நோக்கக் குழையும் விருந்து."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 93,
+    "kind": "spacing",
+    "upstream": [
+      "முகத்தான் அமர்ந்து இனிதுநோக்கி அகத்தானாம்",
+      "இன்சொ லினதே அறம்."
+    ],
+    "reference": [
+      "முகத்தான் அமர்ந்துஇனிது நோக்கி அகத்தானாம்",
+      "இன்சொ லினதே அறம்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 98,
+    "kind": "text",
+    "upstream": [
+      "சிறுமையுவு நீங்கிய இன்சொல் மறுமையும்",
+      "இம்மையும் இன்பம் தரும்."
+    ],
+    "reference": [
+      "சிறுமையுள் நீங்கிய இன்சொல் மறுமையும்",
+      "இம்மையும் இன்பம் தரும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 99,
+    "kind": "punctuation",
+    "upstream": [
+      "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ",
+      "வன்சொல் வழங்கு வது?"
+    ],
+    "reference": [
+      "இன்சொல் இனிதீன்றல் காண்பான் எவன்கொலோ",
+      "வன்சொல் வழங்கு வது."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 143,
+    "kind": "spacing",
+    "upstream": [
+      "விளிந்தாரின் வேறல்லர் மன்ற தெளிந்தாரில்",
+      "தீமை புரிந்து ஒழுகு வார்."
+    ],
+    "reference": [
+      "விளிந்தாரின் வேறல்லர் மன்ற தெளிந்தாரில்",
+      "தீமை புரிந்துஒழுகு வார்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 154,
+    "kind": "text",
+    "upstream": [
+      "நிறையுடைமை நீங்காமை வேண்டின் பொற்யுடைமை",
+      "போற்றி யொழுகப் படும்."
+    ],
+    "reference": [
+      "நிறையுடைமை நீங்காமை வேண்டின் பொறையுடைமை",
+      "போற்றி யொழுகப் படும்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 165,
+    "kind": "text",
+    "upstream": [
+      "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார்",
+      "வழுக்காயும் கேடீன் பது."
+    ],
+    "reference": [
+      "அழுக்காறு உடையார்க்கு அதுசாலும் ஒன்னார்",
+      "வழுக்கியும் கேடீன் பது."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 183,
+    "kind": "text",
+    "upstream": [
+      "புறங்கூறிப் பொய்த்துயிர் வாழ்தலின் சாதல்",
+      "அறங்கூற்றும் ஆக்கத் தரும்."
+    ],
+    "reference": [
+      "புறங்கூறிப் பொய்த்துயிர் வாழ்தலின் சாதல்",
+      "அறங்கூறும் ஆக்கந் தரும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 204,
+    "kind": "text",
+    "upstream": [
+      "மறந்தும் பிறன்கேடு சூழற்க சூழின்",
+      "அறஞ்சூழம் சூழ்ந்தவன் கேடு."
+    ],
+    "reference": [
+      "மறந்தும் பிறன்கேடு சூழற்க சூழின்",
+      "அறஞ்சூழும் சூழ்ந்தவன் கேடு."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 208,
+    "kind": "text",
+    "upstream": [
+      "தீயவை செய்தார் கெடுதல் நிழல்தன்னை",
+      "வீயாது அஇஉறைந் தற்று."
+    ],
+    "reference": [
+      "தீயவை செய்தார் கெடுதல் நிழல்தன்னை",
+      "வீயாது அடிஉறைந் தற்று."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 211,
+    "kind": "spacing",
+    "upstream": [
+      "கைம்மாறு வேண்டா கடப்பாடு மாரிமாட்டு",
+      "என் ஆற்றுங் கொல்லோ உலகு."
+    ],
+    "reference": [
+      "கைம்மாறு வேண்டா கடப்பாடு மாரிமாட்டு",
+      "என்ஆற்றுங் கொல்லோ உலகு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 214,
+    "kind": "text",
+    "upstream": [
+      "ஒத்த தறவோன் உயிர்வாழ்வான் மற்றையான்",
+      "செத்தாருள் வைக்கப் படும்."
+    ],
+    "reference": [
+      "ஒத்த தறிவான் உயிர்வாழ்வான் மற்றையான்",
+      "செத்தாருள் வைக்கப் படும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 237,
+    "kind": "punctuation",
+    "upstream": [
+      "புகழ்பட வாழாதார் தந்நோவார் தம்மை",
+      "இகழ்வாரை நோவது எவன்?"
+    ],
+    "reference": [
+      "புகழ்பட வாழாதார் தந்நோவார் தம்மை",
+      "இகழ்வாரை நோவது எவன்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 242,
+    "kind": "text",
+    "upstream": [
+      "நல்லாற்றாள் நாடி அருளாள்க பல்லாற்றால்",
+      "தேரினும் அஃதே துணை."
+    ],
+    "reference": [
+      "நல்லாற்றால் நாடி அருளாள்க பல்லாற்றால்",
+      "தேரினும் அஃதே துணை."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 250,
+    "kind": "text",
+    "upstream": [
+      "வலியார்முன் தன்னை நினைக்கதான் தன்னின்",
+      "மெலியார்மேல் செல்லு மிடத்து."
+    ],
+    "reference": [
+      "வலியார்முன் தன்னை நினைக்கதான் தன்னின்",
+      "மெலியார்மேல் செல்லும் இடத்து."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 251,
+    "kind": "punctuation",
+    "upstream": [
+      "தன்னூன் பெருக்கற்குத் தான்பிறிது ஊனுண்பான்",
+      "எங்ஙனம் ஆளும் அருள்?"
+    ],
+    "reference": [
+      "தன்னூன் பெருக்கற்குத் தான்பிறிது ஊனுண்பான்",
+      "எங்ஙனம் ஆளும் அருள்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 253,
+    "kind": "text",
+    "upstream": [
+      "படைகொண்டார் நெஞ்சம்போல் நன்னூக்காது ஒன்றன்",
+      "உடல்சுவை உண்டார் மனம்."
+    ],
+    "reference": [
+      "படைகொண்டார் நெஞ்சம்போல் நன்றூக்காது ஒன்றன்",
+      "உடல்சுவை உண்டார் மனம்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 254,
+    "kind": "text",
+    "upstream": [
+      "அருளல்ல தியாதெனிற் கொல்லாமை கோறல்",
+      "பொருளல்லது அவ்வூன் தினல்."
+    ],
+    "reference": [
+      "அருளல்லது யாதெனில் கொல்லாமை கோறல்",
+      "பொருளல்லது அவ்வூன் தினல்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 269,
+    "kind": "text",
+    "upstream": [
+      "கூற்றம் குதித்தலும் கைகூடும் நோற்றலின்",
+      "ஆற்றல் தலைப்பட் டவர்க்குல்."
+    ],
+    "reference": [
+      "கூற்றம் குதித்தலும் கைகூடும் நோற்றலின்",
+      "ஆற்றல் தலைப்பட் டவர்க்கு."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 276,
+    "kind": "text",
+    "upstream": [
+      "நெஞ்சின் துறவார் துறந்தார்போல் வஞ்சித்து",
+      "வாழ்வாரின் வன்கணார் இல்."
+    ],
+    "reference": [
+      "நெஞ்சில் துறவார் துறந்தார்போல் வஞ்சித்து",
+      "வாழ்வாரின் வன்கணார் இல்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 277,
+    "kind": "text",
+    "upstream": [
+      "புறங்குன்றி கண்டனைய ரேனும் அகங்குன்றி",
+      "முக்கிற் கரியார் உடைத்து."
+    ],
+    "reference": [
+      "புறங்குன்றி கண்டனைய ரேனும் அகங்குன்றி",
+      "மூக்கிற் கரியார் உடைத்து."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 287,
+    "kind": "text",
+    "upstream": [
+      "களவென்னும் காரறி வாண்மை அளவென்னும்",
+      "ஆற்றல் புரிந்தார்கண்ட இல்."
+    ],
+    "reference": [
+      "களவென்னும் காரறி வாண்மை அளவென்னும்",
+      "ஆற்றல் புரிந்தார்கண் இல்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 290,
+    "kind": "text",
+    "upstream": [
+      "கள்வார்க்குத் தள்ளும் உயிர்நிலை கள்வார்க்குத்",
+      "தள்ளாது புத்தே ளுளகு."
+    ],
+    "reference": [
+      "கள்வார்க்குத் தள்ளும் உயிர்நிலை கள்ளார்க்குத்",
+      "தள்ளாது புத்தே ளுலகு."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 298,
+    "kind": "text",
+    "upstream": [
+      "புறள்தூய்மை நீரான் அமையும் அகந்தூய்மை",
+      "வாய்மையால் காணப் படும்."
+    ],
+    "reference": [
+      "புறந்தூய்மை நீரான் அமையும் அகந்தூய்மை",
+      "வாய்மையால் காணப் படும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 301,
+    "kind": "punctuation",
+    "upstream": [
+      "செல்லிடத்துக் காப்பான் சினங்காப்பான் அல்லிடத்துக்",
+      "காக்கின்என் காவாக்கால் என்?"
+    ],
+    "reference": [
+      "செல்லிடத்துக் காப்பான் சினங்காப்பான் அல்லிடத்துக்",
+      "காக்கின்என் காவாக்கால் என்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 318,
+    "kind": "text",
+    "upstream": [
+      "தன்னுயிர்ககு ஏன்னாமை தானறிவான் என்கொலோ",
+      "மன்னுயிர்க்கு இன்னா செயல்."
+    ],
+    "reference": [
+      "தன்னயிர்க்கு இன்னாமை தானறிவான் என்கொலோ",
+      "மன்னுயிர்க்கு இன்னா செயல்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 330,
+    "kind": "text",
+    "upstream": [
+      "உயிருடம்பின் நீக்கியா ரென்ப செயிருடம்பின்",
+      "செல்லாத்தீ வாழ்க்கை யவர்."
+    ],
+    "reference": [
+      "உயிர்உடம்பின் நீக்கியார் என்ப செயிர் உடம்பின்",
+      "செல்லாத்தீ வாழ்க்கை யவர்."
+    ],
+    "madurai": "wikisource",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 346,
+    "kind": "spacing",
+    "upstream": [
+      "யான்எனது என்னும் செருக்குஅறுப்பான் வானோர்க்கு",
+      "உயர்ந்த உலகம் புகும்."
+    ],
+    "reference": [
+      "யான்எனது என்னும்செருக்கு அறுப்பான் வானோர்க்கு",
+      "உயர்ந்த உலகம் புகும்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 347,
+    "kind": "spacing",
+    "upstream": [
+      "பற்றி விடாஅ இடும்பைகள் பற்றினைப்",
+      "பற்றி விடாஅ தவர் க்கு."
+    ],
+    "reference": [
+      "பற்றி விடாஅ இடும்பைகள் பற்றினைப்",
+      "பற்றி விடாஅ தவர்க்கு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 360,
+    "kind": "text",
+    "upstream": [
+      "காமம் வெகுளி மயக்கம் இவ்மூன்றன்",
+      "நாமம் கெடக்கெடும் நோய்."
+    ],
+    "reference": [
+      "காமம் வெகுளி மயக்கம் இவைமூன்றன்",
+      "நாமம் கெடக்கெடும் நோய்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 379,
+    "kind": "punctuation",
+    "upstream": [
+      "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால்",
+      "அல்லற் படுவ தெவன்?"
+    ],
+    "reference": [
+      "நன்றாங்கால் நல்லவாக் காண்பவர் அன்றாங்கால்",
+      "அல்லற் படுவ தெவன்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 383,
+    "kind": "text",
+    "upstream": [
+      "தூங்காமை கல்வி துணிவுடைமை இம்மூன்றும்",
+      "நீங்கா நிலனான் பவர்க்கு."
+    ],
+    "reference": [
+      "தூங்காமை கல்வி துணிவுடைமை இம்மூன்றும்",
+      "நீங்கா நிலனாள் பவர்க்கு."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 408,
+    "kind": "spacing",
+    "upstream": [
+      "நல்லார்கண் பட்ட வறுமையின் இன்னாதே",
+      "கல்லார்கண் பட் ட திரு."
+    ],
+    "reference": [
+      "நல்லார்கண் பட்ட வறுமையின் இன்னாதே",
+      "கல்லார்கண் பட்ட திரு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 420,
+    "kind": "punctuation",
+    "upstream": [
+      "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள்",
+      "அவியினும் வாழினும் என்?"
+    ],
+    "reference": [
+      "செவியிற் சுவையுணரா வாயுணர்வின் மாக்கள்",
+      "அவியினும் வாழினும் என்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 436,
+    "kind": "punctuation",
+    "upstream": [
+      "தன்குற்றம் நீக்கிப் பிறர்குற்றங் காண்கிற்பின்",
+      "என்குற்ற மாகும் இறைக்கு?"
+    ],
+    "reference": [
+      "தன்குற்றம் நீக்கிப் பிறர்குற்றங் காண்கிற்பின்",
+      "என்குற்ற மாகும் இறைக்கு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 450,
+    "kind": "text",
+    "upstream": [
+      "பல்லார் பகைகொளலிற் பத்தடுத்த தீமைத்தே",
+      "நல்லார் தொடர்கை விடல்."
+    ],
+    "reference": [
+      "பல்லார் பகைகொளவிற் பத்தடுத்த தீமைத்தே",
+      "நல்லார் தொடர்கை விடல்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 483,
+    "kind": "text",
+    "upstream": [
+      "அருவினை யென்ப உளவோ கருவியான்",
+      "காலம் அற஧ந்து செயின்."
+    ],
+    "reference": [
+      "அருவினை யென்ப உளவோ கருவியான்",
+      "காலம் அறிந்து செயின்."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 530,
+    "kind": "spacing",
+    "upstream": [
+      "உழைப்பிரிந்து காரணத்தின் வந்தானை வேந்தன்",
+      "இழைத் திருந்து எண்ணிக் கொளல்."
+    ],
+    "reference": [
+      "உழைப்பிரிந்து காரணத்தின் வந்தானை வேந்தன்",
+      "இழைத்திருந்து எண்ணிக் கொளல்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 532,
+    "kind": "spacing",
+    "upstream": [
+      "பொச்சாப்புக் கொல்லும் புகழை அறிவினை",
+      "நிச்ச நிரப்புக் கொன் றாங்கு."
+    ],
+    "reference": [
+      "பொச்சாப்புக் கொல்லும் புகழை அறிவினை",
+      "நிச்ச நிரப்புக்கொன் றாங்கு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 542,
+    "kind": "spacing",
+    "upstream": [
+      "வானோக்கி வாழும் உலகெல்லாம் மன்னவன்",
+      "கோல் நோக்கி வாழுங் குடி."
+    ],
+    "reference": [
+      "வானோக்கி வாழும் உலகெல்லாம் மன்னவன்",
+      "கோல்நோக்கி வாழுங் குடி."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 599,
+    "kind": "text",
+    "upstream": [
+      "பரியது கூர்ங்கோட்டது ஆயினும் யானை",
+      "஦வ்ருஉம் புலிதாக் குறின்."
+    ],
+    "reference": [
+      "பரியது கூர்ங்கோட்டது ஆயினும் யானை",
+      "வெரூஉம் புலிதாக் குறின்."
+    ],
+    "madurai": "upstream",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 600,
+    "kind": "spacing",
+    "upstream": [
+      "உரமொருவற்கு உள்ள வெறுக்கைஅஃ தில்லார்",
+      "மரம்மக்க ளாதலே வேறு."
+    ],
+    "reference": [
+      "உரமொருவற்கு உள்ள வெறுக்கை அஃதில்லார்",
+      "மரம்மக்க ளாதலே வேறு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 650,
+    "kind": "text",
+    "upstream": [
+      "இணருழ்த்தும் நாறா மலரனையர் கற்றது",
+      "உணர விரித்துரையா தார்."
+    ],
+    "reference": [
+      "இணர்ஊழ்த்தும் நாறா மலரனையர் கற்றது",
+      "உணர விரித்துரையா தார்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 651,
+    "kind": "text",
+    "upstream": [
+      "துணைநலம் ஆக்கம் த்ருஉம் வினைநலம்",
+      "வேண்டிய எல்லாந் தரும்."
+    ],
+    "reference": [
+      "துணைநலம் ஆக்கம் தரூஉம் வினைநலம்",
+      "வேண்டிய எல்லாந் தரும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 653,
+    "kind": "text",
+    "upstream": [
+      "ஒஓதல் வேண்டும் ஒளிமாழ்கும் செய்வினை",
+      "ஆஅதும் என்னு மவர்."
+    ],
+    "reference": [
+      "ஓஒதல் வேண்டும் ஒளிமாழ்கும் செய்வினை",
+      "ஆஅதும் என்னு மவர்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 689,
+    "kind": "spacing",
+    "upstream": [
+      "விடுமாற்றம் வேந்தர்க்கு உரைப்பான் வடுமாற்றம்",
+      "வாய்சேரா வன்கணவன்."
+    ],
+    "reference": [
+      "விடுமாற்றம் வேந்தர்க்கு உரைப்பான் வடுமாற்றம்",
+      "வாய்சேரா வன்க ணவன்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 701,
+    "kind": "text",
+    "upstream": [
+      "கூறாமை நோக்கக் குறிப்பறிவான் எஞ்ஞான்றும்",
+      "மாறாநீர் வையக் கணி."
+    ],
+    "reference": [
+      "கூறாமை நோக்கிக் குறிப்பறிவான் எஞ்ஞான்றும்",
+      "மாறாநீர் வையக் கணி."
+    ],
+    "madurai": "wikisource",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 705,
+    "kind": "punctuation",
+    "upstream": [
+      "குறிப்பிற் குறிப்புணரா வாயின் உறுப்பினுள்",
+      "என்ன பயத்தவோ கண்?"
+    ],
+    "reference": [
+      "குறிப்பிற் குறிப்புணரா வாயின் உறுப்பினுள்",
+      "என்ன பயத்தவோ கண்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 711,
+    "kind": "text",
+    "upstream": [
+      "அவையறிநது ஆராய்ந்து சொல்லுக சொல்லின்",
+      "தொகையறிந்த தூய்மை யவர்."
+    ],
+    "reference": [
+      "அவையறிந்து ஆராய்ந்து சொல்லுக சொல்லின்",
+      "தொகையறிந்த தூய்மை யவர்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 719,
+    "kind": "text",
+    "upstream": [
+      "புல்லவையுள் பொச்சாந்தும் சொல்லற்க நல்லவையுள்",
+      "நன்குசலச் சொல்லு வார்."
+    ],
+    "reference": [
+      "புல்லவையுள் பொச்சாந்தும் சொல்லற்க நல்லவையுள்",
+      "நன்குசெலச் சொல்லு வார்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 775,
+    "kind": "text",
+    "upstream": [
+      "விழித்தகண் வேல்கொண டெறிய அழித்திமைப்பின்",
+      "ஒட்டன்றோ வன்க ணவர்க்கு."
+    ],
+    "reference": [
+      "விழித்தகண் வேல்கொண் டெறிய அழித்திமைப்பின்",
+      "ஒட்டன்றோ வன்க ணவர்க்கு."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 795,
+    "kind": "text",
+    "upstream": [
+      "அழச்சொல்லி அல்லது இடித்து வழக்கறிய",
+      "வல்லார்நடபு ஆய்ந்து கொளல்."
+    ],
+    "reference": [
+      "அழச்சொல்லி அல்லது இடித்து வழக்கறிய",
+      "வல்லார்நட்பு ஆய்ந்து கொளல்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 812,
+    "kind": "text",
+    "upstream": [
+      "உறின்நட்டு அறினொருஉம் ஒப்பிலார் கேண்மை",
+      "பெறினும் இழப்பினும் என்?"
+    ],
+    "reference": [
+      "உறின்நட்டு அறின்ஒருஉம் ஒப்பிலார் கேண்மை",
+      "பெறினும் இழப்பினும் என்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 851,
+    "kind": "text",
+    "upstream": [
+      "இகலென்ப எல்லா உயிர்க்கும் பகலென்னும்",
+      "பண்பின்மை பார஧க்கும் நோய்."
+    ],
+    "reference": [
+      "இகலென்ப எல்லா உயிர்க்கும் பகலென்னும்",
+      "பண்பின்மை பாரிக்கும் நோய்."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 855,
+    "kind": "text",
+    "upstream": [
+      "இகலெதிர் சாய்ந்தொழுக வல்லாரை யாரே",
+      "மிக்லூக்கும் தன்மை யவர்."
+    ],
+    "reference": [
+      "இகலெதிர் சாய்ந்தொழுக வல்லாரை யாரே",
+      "மிகலூக்கும் தன்மை யவர்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 895,
+    "kind": "spacing",
+    "upstream": [
+      "யாண்டுச்சென்று யாண்டும் உளராகார் வெந்துப்பின்",
+      "வேந்து செறப்பட் டவர்."
+    ],
+    "reference": [
+      "யாண்டுச்சென்று யாண்டும் உளராகார்",
+      "வெந்துப்பின்\tவேந்து செறப்பட் டவர்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 908,
+    "kind": "spacing",
+    "upstream": [
+      "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள்",
+      "பெட் டாங்கு ஒழுகு பவர்."
+    ],
+    "reference": [
+      "நட்டார் குறைமுடியார் நன்றாற்றார் நன்னுதலாள்",
+      "பெட்டாங்கு ஒழுகு பவர்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 913,
+    "kind": "text",
+    "upstream": [
+      "பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில்",
+      "ஏத஧ல் பிணந்தழீஇ அற்று."
+    ],
+    "reference": [
+      "பொருட்பெண்டிர் பொய்ம்மை முயக்கம் இருட்டறையில்",
+      "ஏதில் பிணந்தழீஇ அற்று."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 934,
+    "kind": "text",
+    "upstream": [
+      "சிறுமை பலசெய்து சீரழக்கும் சூதின்",
+      "வறுமை தருவதொன்று இல்."
+    ],
+    "reference": [
+      "சிறுமை பலசெய்து சீரழிக்கும் சூதின்",
+      "வறுமை தருவதொன்று இல்."
+    ],
+    "madurai": "wikisource",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 950,
+    "kind": "spacing",
+    "upstream": [
+      "உற்றவன் தீர்ப்பான் மருந்துழைச் செல்வானென்று",
+      "அப்பால் நாற் கூற்றே மருந்து."
+    ],
+    "reference": [
+      "உற்றவன் தீர்ப்பான் மருந்துழைச் செல்வானென்று",
+      "அப்பால்நாற் கூற்றே மருந்து."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 956,
+    "kind": "spacing",
+    "upstream": [
+      "சலம்பற்றிச் சால்பில செய்யார்மா சற்ற",
+      "குலம்பற்றி வாழ்தும் என் பார்."
+    ],
+    "reference": [
+      "சலம்பற்றிச் சால்பில செய்யார்மா சற்ற",
+      "குலம்பற்றி வாழ்தும்என் பார்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 957,
+    "kind": "text",
+    "upstream": [
+      "குடிப்பிறந்தார் கண்விளங்கும் குற்றம் விசும்பின்",
+      "மத஧க்கண் மறுப்போல் உயர்ந்து."
+    ],
+    "reference": [
+      "குடிப்பிறந்தார் கண்விளங்கும் குற்றம் விசும்பின்",
+      "மதிக்கண் மறுப்போல் உயர்ந்து."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 976,
+    "kind": "spacing",
+    "upstream": [
+      "சிறியார் உணர்ச்சியுள் இல்லை பெரியாரைப்",
+      "பேணிக் கொள் வேம் என்னும் நோக்கு."
+    ],
+    "reference": [
+      "சிறியார் உணர்ச்சியுள் இல்லை பெரியாரைப்",
+      "பேணிக்கொள் வேம்என்னும் நோக்கு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 988,
+    "kind": "spacing",
+    "upstream": [
+      "இன்மை ஒருவற்கு இளிவன்று சால்பென்னும்",
+      "திண்மை உண் டாகப் பெறின்."
+    ],
+    "reference": [
+      "இன்மை ஒருவற்கு இளிவன்று சால்பென்னும்",
+      "திண்மைஉண் டாகப் பெறின்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1020,
+    "kind": "text",
+    "upstream": [
+      "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை",
+      "நாணால் உயிர்மருட்டி அற்று."
+    ],
+    "reference": [
+      "நாண்அகத் தில்லார் இயக்கம் மரப்பாவை",
+      "நாணால் உயிர்மருட்டி யற்று."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1081,
+    "kind": "spacing",
+    "upstream": [
+      "அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை",
+      "மாதர்கொல் மாலும் என் நெஞ்சு."
+    ],
+    "reference": [
+      "அணங்குகொல் ஆய்மயில் கொல்லோ கனங்குழை",
+      "மாதர்கொல் மாலும்என் நெஞ்சு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1104,
+    "kind": "punctuation",
+    "upstream": [
+      "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும்",
+      "தீயாண்டுப் பெற்றாள் இவள்?"
+    ],
+    "reference": [
+      "நீங்கின் தெறூஉம் குறுகுங்கால் தண்ணென்னும்",
+      "தீயாண்டுப் பெற்றாள் இவள்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1105,
+    "kind": "spacing",
+    "upstream": [
+      "வேட்ட பொழுதின் அவையவை போலுமே",
+      "தோட்டார் கதுப்பினாள் தோள்."
+    ],
+    "reference": [
+      "வேட்ட பொழுதின் அவையவை போலுமே",
+      "தோட் டார் கதுப்பினாள் தோள்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1117,
+    "kind": "text",
+    "upstream": [
+      "அறுவாய் நிறைந்த அவிர்மதிக்குப் க்குப் போல",
+      "மறுவுண்டோ மாதர் முகத்து."
+    ],
+    "reference": [
+      "அறுவாய் நிறைந்த அவிர்மதிக்குப் போல",
+      "மறுவுண்டோ மாதர் முகத்து."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1118,
+    "kind": "text",
+    "upstream": [
+      "மாதர் முகம்போல் ஒளிவிட வல்லையேல்",
+      "காதலை வாழி மத஧."
+    ],
+    "reference": [
+      "மாதர் முகம்போல் ஒளிவிட வல்லையேல்",
+      "காதலை வாழி மதி."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1129,
+    "kind": "spacing",
+    "upstream": [
+      "இமைப்பின் கரப்பாக்கு அறிவல் அனைத்திற்கே",
+      "ஏதிலர் என்னும் இவ் வூர்."
+    ],
+    "reference": [
+      "இமைப்பின் கரப்பாக்கு அறிவல் அனைத்திற்கே",
+      "ஏதிலர் என்னும்இவ் வூர்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1130,
+    "kind": "spacing",
+    "upstream": [
+      "உவந்துறைவர் உள்ளத்துள் என்றும் இகந்துறைவர்",
+      "ஏதிலர் என்னும் இவ் வூர்."
+    ],
+    "reference": [
+      "உவந்துறைவர் உள்ளத்துள் என்றும் இகந்துறைவர்",
+      "ஏதிலர் என்னும்இவ் வூர்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1172,
+    "kind": "punctuation",
+    "upstream": [
+      "தெரிந்துணரா நோக்கிய உண்கண் பரிந்துணராப்",
+      "பைதல் உழப்பது எவன்?"
+    ],
+    "reference": [
+      "தெரிந்துணரா நோக்கிய உண்கண் பரிந்துணராப்",
+      "பைதல் உழப்பது எவன்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1192,
+    "kind": "text",
+    "upstream": [
+      "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு",
+      "வீழ்வார் அள஧ க்கும் அளி."
+    ],
+    "reference": [
+      "வாழ்வார்க்கு வானம் பயந்தற்றால் வீழ்வார்க்கு",
+      "வீழ்வார் அளிக்கும் அளி."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1202,
+    "kind": "text",
+    "upstream": [
+      "எனைத்தொனறு இனிதேகாண் காமம்தாம் வீழ்வார்",
+      "நினைப்ப வருவதொன்று ஏல்."
+    ],
+    "reference": [
+      "எனைத்தொன்று இனிதேகாண் காமம்தாம் வீழ்வார்",
+      "நினைப்ப வருவதொன்று இல்."
+    ],
+    "madurai": "neither",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1206,
+    "kind": "text",
+    "upstream": [
+      "மற்றியான் என்னுளேன் மன்னோ அவரொடியான்",
+      "உற்றநாள் உள்ள உளேன்."
+    ],
+    "reference": [
+      "மற்றியான் என்னுளேன் மன்னோ அவரொடுயான்",
+      "உற்றநாள் உள்ள உளேன்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1225,
+    "kind": "punctuation",
+    "upstream": [
+      "காலைக்குச் செய்தநன்று என்கொல் எவன்கொல்யான்",
+      "மாலைக்குச் செய்த பகை?"
+    ],
+    "reference": [
+      "காலைக்குச் செய்தநன்று என்கொல் எவன்கொல்யான்",
+      "மாலைக்குச் செய்த பகை."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1284,
+    "kind": "spacing",
+    "upstream": [
+      "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து",
+      "கூடற்கண் சென்றது என் னெஞ்சு."
+    ],
+    "reference": [
+      "ஊடற்கண் சென்றேன்மன் தோழி அதுமறந்து",
+      "கூடற்கண் சென்றதுஎன் னெஞ்சு."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1307,
+    "kind": "spacing",
+    "upstream": [
+      "ஊடலின் உண்டாங்கோர் துன்பம் புணர்வது",
+      "நீடுவ தன்று கொல் என்று."
+    ],
+    "reference": [
+      "ஊடலின் உண்டாங்கோர் துன்பம் புணர்வது",
+      "நீடுவ தன்றுகொல் என்று."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1321,
+    "kind": "text",
+    "upstream": [
+      "இல்லை தவறவர்க்கு ஆயினும் ஊடுதல்",
+      "வல்லது அவர்அள஧க்கு மாறு."
+    ],
+    "reference": [
+      "இல்லை தவறவர்க்கு ஆயினும் ஊடுதல்",
+      "வல்லது அவர்அளிக்கு மாறு."
+    ],
+    "madurai": "wikisource",
+    "policy": "use-wikisource",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1322,
+    "kind": "text",
+    "upstream": [
+      "ஊடலின் தோன்றும் சிறுதுனி நல்லளி",
+      "வாடினும் பாடு பெறும்."
+    ],
+    "reference": [
+      "ஊடலின் தோன்றும் சிறுதுணி நல்லளி",
+      "வாடினும் பாடு பெறும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1323,
+    "kind": "text",
+    "upstream": [
+      "புலத்தலின் புத்தேள்நாடு உண்டோ நிலத்தொடு",
+      "நீரியைந் தன்னார் அகத்து."
+    ],
+    "reference": [
+      "புலத்தலின் புத்தேள்நாடு உண்டோ நிலத்தொடு",
+      "நீரியைந் தன்னா ரகத்து?"
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1325,
+    "kind": "text",
+    "upstream": [
+      "தவறிலர் ஆயினும் தாம்வீழ்வார் மென்றோள்",
+      "அகறலின் ஆங்கொன் றுடைத்து."
+    ],
+    "reference": [
+      "தவறில ராயினும் தாம்வீழ்வார் மென்றோள்",
+      "அகறலினாங்கொன்று உடைத்து."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1326,
+    "kind": "punctuation",
+    "upstream": [
+      "உணலினும் உண்டது அறல்இனிது காமம்",
+      "புணர்தலின் ஊடல் இனிது."
+    ],
+    "reference": [
+      "உணலினும் உண்டது அறல்இனிது; காமம்",
+      "புணர்தலின் ஊடல் இனிது."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1327,
+    "kind": "text",
+    "upstream": [
+      "ஊடலில் தோற்றவர் வென்றார் அதுமன்னும்",
+      "கூடலிற் காணப் படும்."
+    ],
+    "reference": [
+      "ஊடலில் தோற்றவர் வென்றார்; அதுமுன்னும்",
+      "கூடிலில் காணப் படும்."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1328,
+    "kind": "text",
+    "upstream": [
+      "ஊடிப் பெறுகுவம் கொல்லோ நுதல்வெயர்ப்பக்",
+      "கூடலில் தோன்றிய உப்பு."
+    ],
+    "reference": [
+      "ஊடிப் பெறுகுவங் கொல்லோ நுதல்வெயர்ப்பக்",
+      "கூடலில் தோன்றிய உப்பு?"
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1329,
+    "kind": "text",
+    "upstream": [
+      "ஊடுக மன்னோ ஒளியிழை யாமிரப்ப",
+      "நீடுக மன்னோ இரா."
+    ],
+    "reference": [
+      "ஊடுக மன்னோ ஒளியிழை; யாம்இரப்ப",
+      "நீடுக மன்னோ இரா."
+    ],
+    "madurai": "upstream",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": 1330,
+    "kind": "punctuation",
+    "upstream": [
+      "ஊடுதல் காமத்திற்கு இன்பம் அதற்கின்பம்",
+      "கூடி முயங்கப் பெறின்."
+    ],
+    "reference": [
+      "ஊடுதல் காமத்திற்கு இன்பம், அதற்கின்பம்",
+      "கூடி முயங்கப் பெறின்."
+    ],
+    "madurai": "both",
+    "policy": "retain-upstream",
+    "reviewStatus": "unreviewed"
+  }
+]

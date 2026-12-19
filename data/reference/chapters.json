@@ -1,0 +1,933 @@
+[
+  {
+    "chapterId": 1,
+    "chapterNameTa": "கடவுள் வாழ்த்து",
+    "wikisourceTitle": "கடவுள் வாழ்த்து",
+    "revision": 1531581,
+    "linesSha256": "910ce616dfc336b2dd46e447b0fc9e03235979b5a26cbcedc816c7fd05d16ee7"
+  },
+  {
+    "chapterId": 2,
+    "chapterNameTa": "வான்சிறப்பு",
+    "wikisourceTitle": "வான் சிறப்பு",
+    "revision": 1531582,
+    "linesSha256": "817dd015df5c737004741215a194b96b788a52d8701e22e1b963b9c48637e168"
+  },
+  {
+    "chapterId": 3,
+    "chapterNameTa": "நீத்தார் பெருமை",
+    "wikisourceTitle": "நீத்தார் பெருமை",
+    "revision": 1531583,
+    "linesSha256": "7c114c708ef78788b04a44cc6c9c1024af36e28fd17b0666cdadfe4f1aec29c0"
+  },
+  {
+    "chapterId": 4,
+    "chapterNameTa": "அறன் வலியுறுத்தல்",
+    "wikisourceTitle": "அறன் வலியுறுத்தல்",
+    "revision": 1531584,
+    "linesSha256": "075c140df972f7e857a025f29feaf536eced0d127df35702afb44832f1edd5f7"
+  },
+  {
+    "chapterId": 5,
+    "chapterNameTa": "இல்வாழ்க்கை",
+    "wikisourceTitle": "இல் வாழ்க்கை",
+    "revision": 1531585,
+    "linesSha256": "d9d99d9d3bdbe672d46bb31b30ef80fcc26e2d8c2e71d9a65f55baa0af1f4fd9"
+  },
+  {
+    "chapterId": 6,
+    "chapterNameTa": "வாழ்க்கைத் துணைநலம்",
+    "wikisourceTitle": "வாழ்க்கைத் துணைநலம்",
+    "revision": 1531586,
+    "linesSha256": "40a3da15f12fe57504180b17ae55dcdb4dc23b436000d3c9e88c1c5736207351"
+  },
+  {
+    "chapterId": 7,
+    "chapterNameTa": "மக்கட்பேறு",
+    "wikisourceTitle": "மக்கள் பேறு",
+    "revision": 1531587,
+    "linesSha256": "4aa14ba4f56d4d227ce2ab88cf6e7dadac61c308f27809518e089ac7d4800e94"
+  },
+  {
+    "chapterId": 8,
+    "chapterNameTa": "அன்புடைமை",
+    "wikisourceTitle": "அன்பு உடைமை",
+    "revision": 1531589,
+    "linesSha256": "3a7f9cc198502e42e362c6467f5e9bc8f0e9de5f7062548de7e9f0a315426463"
+  },
+  {
+    "chapterId": 9,
+    "chapterNameTa": "விருந்தோம்பல்",
+    "wikisourceTitle": "விருந்து ஓம்பல்",
+    "revision": 1531591,
+    "linesSha256": "6cdf8585bbe37c33de58d4f217ab3fca8cd3343fdadc2050e4ee9e29ba017121"
+  },
+  {
+    "chapterId": 10,
+    "chapterNameTa": "இனியவை கூறல்",
+    "wikisourceTitle": "இனியவை கூறல்",
+    "revision": 1531593,
+    "linesSha256": "599abe3a8ab349117a0d7100acf4639a331f651b1ed81c6a2736ffbc0e7ab865"
+  },
+  {
+    "chapterId": 11,
+    "chapterNameTa": "செய்ந்நன்றியறிதல்",
+    "wikisourceTitle": "செய்ந்நன்றி அறிதல்",
+    "revision": 1531594,
+    "linesSha256": "c45fbc240c2e629303f87b91c34cb0771bf68cddd35fcf6c01c4c27a8f7271f9"
+  },
+  {
+    "chapterId": 12,
+    "chapterNameTa": "நடுவு நிலைமை",
+    "wikisourceTitle": "நடுவு நிலைமை",
+    "revision": 1531595,
+    "linesSha256": "2e3db0a9950c23097a81a60c0063617e7748e337601819544f33306ac10adc3c"
+  },
+  {
+    "chapterId": 13,
+    "chapterNameTa": "அடக்கம் உடைமை",
+    "wikisourceTitle": "அடக்கம் உடைமை",
+    "revision": 1531599,
+    "linesSha256": "550412d870d5d3aeba3316c741f200e15bd764a5ef32e7deef50993f2295863d"
+  },
+  {
+    "chapterId": 14,
+    "chapterNameTa": "ஒழுக்கம் உடைமை",
+    "wikisourceTitle": "ஒழுக்கம் உடைமை",
+    "revision": 1531600,
+    "linesSha256": "1eb0b22537865705c25744c4e506dd03c249d713e7a5a69fcca1a007e1ffbd4b"
+  },
+  {
+    "chapterId": 15,
+    "chapterNameTa": "பிறனில் விழையாமை",
+    "wikisourceTitle": "பிறன் இல் விழையாமை",
+    "revision": 1531601,
+    "linesSha256": "ded8205305a11226f4785dff7840e17565b342608c8c2ac8320fa60f374a7829"
+  },
+  {
+    "chapterId": 16,
+    "chapterNameTa": "பொறையுடைமை",
+    "wikisourceTitle": "பொறை உடைமை",
+    "revision": 1531602,
+    "linesSha256": "edf80f7444b7df924da88f59841f7fc6c272b1075d48bd990d2c425ca02c9fd1"
+  },
+  {
+    "chapterId": 17,
+    "chapterNameTa": "அழுக்காறாமை",
+    "wikisourceTitle": "அழுக்காறாமை",
+    "revision": 1531603,
+    "linesSha256": "b52a7bb095176475d930c57d723b18e7454a93a337a6dd4acfd64757009624e3"
+  },
+  {
+    "chapterId": 18,
+    "chapterNameTa": "வெஃகாமை",
+    "wikisourceTitle": "வெஃகாமை",
+    "revision": 1531604,
+    "linesSha256": "154ca8b8e649dfe595b48b2da08eca801bb35905eeb4bf76876f5c757a7d1e5f"
+  },
+  {
+    "chapterId": 19,
+    "chapterNameTa": "புறங்கூறாமை",
+    "wikisourceTitle": "புறம் கூறாமை",
+    "revision": 1531605,
+    "linesSha256": "abd9dfb9979af137b7e0ed2c04ba5c6ca797c00d01cf628a6257bab120c344cc"
+  },
+  {
+    "chapterId": 20,
+    "chapterNameTa": "பயனில சொல்லாமை",
+    "wikisourceTitle": "பயன் இல சொல்லாமை",
+    "revision": 1531608,
+    "linesSha256": "038730f0a5eed439aca192edf95029dbbe643ecb06cc72d304b7f14aa2e677b6"
+  },
+  {
+    "chapterId": 21,
+    "chapterNameTa": "தீவினையச்சம்",
+    "wikisourceTitle": "தீவினை அச்சம்",
+    "revision": 1531617,
+    "linesSha256": "fb61b320ef0ed1f1d9f7b4329d7ab88b1af44e178e670e1d2bb06f30cd60a467"
+  },
+  {
+    "chapterId": 22,
+    "chapterNameTa": "ஒப்புரவறிதல்",
+    "wikisourceTitle": "ஒப்புரவு அறிதல்",
+    "revision": 1531618,
+    "linesSha256": "86e590168abbed39d1ca1c8981a5691ec4146a595e2034e71f8460441f6bcc1e"
+  },
+  {
+    "chapterId": 23,
+    "chapterNameTa": "ஈகை",
+    "wikisourceTitle": "ஈகை",
+    "revision": 1531619,
+    "linesSha256": "fb02770aa1bf85f03c28dd652ad88685c16523b37ec00963a2b6f0df549f2862"
+  },
+  {
+    "chapterId": 24,
+    "chapterNameTa": "புகழ்",
+    "wikisourceTitle": "புகழ்",
+    "revision": 1531620,
+    "linesSha256": "801e9569e061ea2dbef522b97ee68b2bba68f13aa284d986831fa1e03811c25a"
+  },
+  {
+    "chapterId": 25,
+    "chapterNameTa": "அருளுடைமை",
+    "wikisourceTitle": "அருள் உடைமை",
+    "revision": 1531621,
+    "linesSha256": "b8d78c071171f0e3f568773ff8c59015e079c94a8fcac7131bff91c57415830b"
+  },
+  {
+    "chapterId": 26,
+    "chapterNameTa": "புலால் மறுத்தல்",
+    "wikisourceTitle": "புலால் மறுத்தல்",
+    "revision": 1531622,
+    "linesSha256": "e22e2858ae9f1a5ba9eb00857c98fda70edf322eeb983ce4f0a639315c851924"
+  },
+  {
+    "chapterId": 27,
+    "chapterNameTa": "தவம்",
+    "wikisourceTitle": "தவம்",
+    "revision": 1531623,
+    "linesSha256": "9a25a28b7a583cccf48d47b159a182ef0173b0f7d31306a38316b74dbdf96a04"
+  },
+  {
+    "chapterId": 28,
+    "chapterNameTa": "கூடா ஒழுக்கம்",
+    "wikisourceTitle": "கூடா ஒழுக்கம்",
+    "revision": 1531624,
+    "linesSha256": "beefe1d519b5d585d95396ac18ce1bbe47f81b68e942a5bf4176e6a277a21ea9"
+  },
+  {
+    "chapterId": 29,
+    "chapterNameTa": "கள்ளாமை",
+    "wikisourceTitle": "கள்ளாமை",
+    "revision": 1531625,
+    "linesSha256": "6172103009d79ae60093ea9f213276f66a1f7001fe2a3ad78cfa995bba20adbc"
+  },
+  {
+    "chapterId": 30,
+    "chapterNameTa": "வாய்மை",
+    "wikisourceTitle": "வாய்மை",
+    "revision": 1531626,
+    "linesSha256": "fbcbbc215333f9cb30634e39b0641f111554dd8b9e16373d96d11352024bda0b"
+  },
+  {
+    "chapterId": 31,
+    "chapterNameTa": "வெகுளாமை",
+    "wikisourceTitle": "வெகுளாமை",
+    "revision": 1531627,
+    "linesSha256": "282c11577a7d7c3f530aaf02572e47a7fb504bbe256524246fad423947c4c46c"
+  },
+  {
+    "chapterId": 32,
+    "chapterNameTa": "இன்னா செய்யாமை",
+    "wikisourceTitle": "இன்னா செய்யாமை",
+    "revision": 1531628,
+    "linesSha256": "3ac7ce87c39da4643dbb143d7da8b591c962b9799fe7484a8c180bd320141bd1"
+  },
+  {
+    "chapterId": 33,
+    "chapterNameTa": "கொல்லாமை",
+    "wikisourceTitle": "கொல்லாமை",
+    "revision": 1531629,
+    "linesSha256": "476a7d4405fe50da3f7f5044fddc24bfe0290af6d8168e31860a9fbe9415fe8f"
+  },
+  {
+    "chapterId": 34,
+    "chapterNameTa": "நிலையாமை",
+    "wikisourceTitle": "நிலையாமை",
+    "revision": 1531630,
+    "linesSha256": "aa7060e3b795a6d56a5f1d7506ff4952a4414b746dc7b4fe71141847d80751d8"
+  },
+  {
+    "chapterId": 35,
+    "chapterNameTa": "துறவு",
+    "wikisourceTitle": "துறவு",
+    "revision": 1531631,
+    "linesSha256": "611052ae281462fe0153382e77e3d93c579365014dd8e9424aeeb8b266507f6e"
+  },
+  {
+    "chapterId": 36,
+    "chapterNameTa": "மெய்யுணர்தல்",
+    "wikisourceTitle": "மெய் உணர்தல்",
+    "revision": 1531632,
+    "linesSha256": "2d58780f6ffbc191b1664d3d91accb76448f8a4d67def4472939b74cdbe96611"
+  },
+  {
+    "chapterId": 37,
+    "chapterNameTa": "அவா அறுத்தல்",
+    "wikisourceTitle": "அவா அறுத்தல்",
+    "revision": 1531633,
+    "linesSha256": "432bbb59bd3919713d1ab2109f2c2095eae3b2a5b78d5805dc5d18db86aab605"
+  },
+  {
+    "chapterId": 38,
+    "chapterNameTa": "ஊழ்",
+    "wikisourceTitle": "ஊழ்",
+    "revision": 1531634,
+    "linesSha256": "732817e89be888d5ed0a87e3875697b72275fe441a6bc25c49a64009eef854ad"
+  },
+  {
+    "chapterId": 39,
+    "chapterNameTa": "இறைமாட்சி",
+    "wikisourceTitle": "இறை மாட்சி",
+    "revision": 1531635,
+    "linesSha256": "bf37de998928fd1ce3a669e681deb3ea3942890340ba54a5b8458f784b586a8a"
+  },
+  {
+    "chapterId": 40,
+    "chapterNameTa": "கல்வி",
+    "wikisourceTitle": "கல்வி",
+    "revision": 1531636,
+    "linesSha256": "60e006c6081876db3d27ca6bf0df3f324f47112113513fa2b28b5ce86ddcd1d4"
+  },
+  {
+    "chapterId": 41,
+    "chapterNameTa": "கல்லாமை",
+    "wikisourceTitle": "கல்லாமை",
+    "revision": 1531637,
+    "linesSha256": "26c193fe9dddc3f14824972110b2c1e331951ea8ad42682addcfc550e8cecb66"
+  },
+  {
+    "chapterId": 42,
+    "chapterNameTa": "கேள்வி",
+    "wikisourceTitle": "கேள்வி",
+    "revision": 1531638,
+    "linesSha256": "ba9212c03d40970e6cb2cde795632c141027febf6a94d1d9aa960cb0eeec7b76"
+  },
+  {
+    "chapterId": 43,
+    "chapterNameTa": "அறிவுடைமை",
+    "wikisourceTitle": "அறிவு உடைமை",
+    "revision": 1531639,
+    "linesSha256": "5feaa4ecf7a07cc19846356f9289143ad9d0bac41f0bddecfe95f09770b54faa"
+  },
+  {
+    "chapterId": 44,
+    "chapterNameTa": "குற்றங்கடிதல்",
+    "wikisourceTitle": "குற்றம் கடிதல்",
+    "revision": 1531640,
+    "linesSha256": "f1e78dcf36aefaa39469f7a58782c907e485302cd6f9e73366c48e7149a4bbc7"
+  },
+  {
+    "chapterId": 45,
+    "chapterNameTa": "பெரியாரைத் துணைக்கோடல்",
+    "wikisourceTitle": "பெரியோரைத் துணைக்கோடல்",
+    "revision": 1531641,
+    "linesSha256": "fef71df82b61b35d57079eec29608b2859bd8658b2c79f2d26924105df18c212"
+  },
+  {
+    "chapterId": 46,
+    "chapterNameTa": "சிற்றினம் சேராமை",
+    "wikisourceTitle": "சிற்றினம் சேராமை",
+    "revision": 1531642,
+    "linesSha256": "5aab826fd586f7dfd31c270a3ddaae1209ad3e15384b15160a98fd5226d2f91d"
+  },
+  {
+    "chapterId": 47,
+    "chapterNameTa": "தெரிந்து செயல்வகை",
+    "wikisourceTitle": "தெரிந்து செயல் வகை",
+    "revision": 1531643,
+    "linesSha256": "1ba259e1824b6cd8949384aee8773d9db5784abb8eac531e81a8c3d12c2ca66c"
+  },
+  {
+    "chapterId": 48,
+    "chapterNameTa": "வலியறிதல்",
+    "wikisourceTitle": "வலி அறிதல்",
+    "revision": 1531644,
+    "linesSha256": "c2f9f5cfade72ddcb30e536ebd5be71e2ef45480f8879d3da621ff8b4a4cc502"
+  },
+  {
+    "chapterId": 49,
+    "chapterNameTa": "காலமறிதல்",
+    "wikisourceTitle": "காலம் அறிதல்",
+    "revision": 1531645,
+    "linesSha256": "eae2676cc380f4849ffea53184090e5a5551418c7bb7362cd5e555733577ef16"
+  },
+  {
+    "chapterId": 50,
+    "chapterNameTa": "இடனறிதல்",
+    "wikisourceTitle": "இடன் அறிதல்",
+    "revision": 1531648,
+    "linesSha256": "052fa23d1090ed25b81fac57c52f5ed3e0d7c7508fab7a144a0d00842ba8b980"
+  },
+  {
+    "chapterId": 51,
+    "chapterNameTa": "தெரிந்து தெளிதல்",
+    "wikisourceTitle": "தெரிந்து தெளிதல்",
+    "revision": 1531650,
+    "linesSha256": "530b3c4b22747ee9c90cd85268d42ef0f77a51e6c9321d551559b6cb34e92e84"
+  },
+  {
+    "chapterId": 52,
+    "chapterNameTa": "தெரிந்து வினையாடல்",
+    "wikisourceTitle": "தெரிந்து வினையாடல்",
+    "revision": 1531651,
+    "linesSha256": "5328bf60d9659537d7a0a5cc0901ef54d6f0b4b8184a9c9ff631788bbd8aed75"
+  },
+  {
+    "chapterId": 53,
+    "chapterNameTa": "சுற்றந் தழால்",
+    "wikisourceTitle": "சுற்றம் தழால்",
+    "revision": 1531652,
+    "linesSha256": "6de9a389531abddda16434a19fe0c649526a7458cefcb3e2d185fad6e88112cb"
+  },
+  {
+    "chapterId": 54,
+    "chapterNameTa": "பொச்சாவாமை",
+    "wikisourceTitle": "பொச்சாவாமை",
+    "revision": 1531653,
+    "linesSha256": "d5444e9465a5ef065d07e52195f1a4f6a53308c51dfbd5fb2c7d36b878b14e3f"
+  },
+  {
+    "chapterId": 55,
+    "chapterNameTa": "செங்கோன்மை",
+    "wikisourceTitle": "செங்கோன்மை",
+    "revision": 1531654,
+    "linesSha256": "2ec0f22df4dfb10eadf27a95539f657386fbf3dbfdc13357f3181b5d096f44f3"
+  },
+  {
+    "chapterId": 56,
+    "chapterNameTa": "கொடுங்கோன்மை",
+    "wikisourceTitle": "கொடுங்கோன்மை",
+    "revision": 1531655,
+    "linesSha256": "e6eb2a75c2e4987427615cea7dc6e9494fb5ef5ba4e226a31b806708b4ebcf13"
+  },
+  {
+    "chapterId": 57,
+    "chapterNameTa": "வெருவந்த செய்யாமை",
+    "wikisourceTitle": "வெருவந்த செய்யாமை",
+    "revision": 1531656,
+    "linesSha256": "14bb9403654ed9078ec3d23fdbbd6eae947277149e434db54516825abd81eba7"
+  },
+  {
+    "chapterId": 58,
+    "chapterNameTa": "கண்ணோட்டம்",
+    "wikisourceTitle": "கண்ணோட்டம்",
+    "revision": 1531657,
+    "linesSha256": "2f0fa3d03fb5053a315e9f175273526069f12f01589b5d5e88dec6bc88857079"
+  },
+  {
+    "chapterId": 59,
+    "chapterNameTa": "ஒற்றாடல்",
+    "wikisourceTitle": "ஒற்றாடல்",
+    "revision": 1531658,
+    "linesSha256": "ecf3b127ff3b3c1548109b5feb41f5f5faf74feb2f58108be4a3ea566e27230e"
+  },
+  {
+    "chapterId": 60,
+    "chapterNameTa": "ஊக்கம் உடைமை",
+    "wikisourceTitle": "ஊக்கம் உடைமை",
+    "revision": 1531659,
+    "linesSha256": "d0adc4d34e007aeb521973fba35a7ff12e9c24d7717cdd13329b01792f90c5a8"
+  },
+  {
+    "chapterId": 61,
+    "chapterNameTa": "மடி இன்மை",
+    "wikisourceTitle": "மடி இன்மை",
+    "revision": 1531660,
+    "linesSha256": "b37c908a45d8f164bf8364aabf94d288a6cb8654e958deac1969659275779316"
+  },
+  {
+    "chapterId": 62,
+    "chapterNameTa": "ஆள்வினை உடைமை",
+    "wikisourceTitle": "ஆள்வினை உடைமை",
+    "revision": 1531661,
+    "linesSha256": "8a6b8f4c1582dca2a4c4b4b735fccb4fd568ebdca57b2544f4f97d1dc628eced"
+  },
+  {
+    "chapterId": 63,
+    "chapterNameTa": "இடுக்கண் அழியாமை",
+    "wikisourceTitle": "இடுக்கண் அழியாமை",
+    "revision": 1531673,
+    "linesSha256": "1151bf008a3bf2b681e546cead42202cb06615de6ca6d9f2b31f0cf32acd2bf9"
+  },
+  {
+    "chapterId": 64,
+    "chapterNameTa": "அமைச்சு",
+    "wikisourceTitle": "அமைச்சு",
+    "revision": 1531674,
+    "linesSha256": "0ea86eebcd17dea1e0af0682954b20eb07d373062965fb89cde98ded0d4c49a8"
+  },
+  {
+    "chapterId": 65,
+    "chapterNameTa": "சொல்வன்மை",
+    "wikisourceTitle": "சொல்வன்மை",
+    "revision": 1531675,
+    "linesSha256": "5899502a091985901b0440478c2bc42a3abbe518ba004851458d6add57bb2cca"
+  },
+  {
+    "chapterId": 66,
+    "chapterNameTa": "வினைத் தூய்மை",
+    "wikisourceTitle": "வினைத் தூய்மை",
+    "revision": 1531676,
+    "linesSha256": "10300edbad999a64ac6d7589b1719fe38b90ecfcf73e3f943610538174904c3c"
+  },
+  {
+    "chapterId": 67,
+    "chapterNameTa": "வினைத்திட்பம்",
+    "wikisourceTitle": "வினைத் திட்பம்",
+    "revision": 1531677,
+    "linesSha256": "fb585d42c9ae6baf967765dd85e245bd448e3e625025dd94b1d640a06d938ff4"
+  },
+  {
+    "chapterId": 68,
+    "chapterNameTa": "வினை செயல்வகை",
+    "wikisourceTitle": "வினை செயல் வகை",
+    "revision": 1531679,
+    "linesSha256": "19c87727c9272aeab2942329855e9f2eb25ad776eb0979d1147d08c654b4436b"
+  },
+  {
+    "chapterId": 69,
+    "chapterNameTa": "தூது",
+    "wikisourceTitle": "தூது",
+    "revision": 1531680,
+    "linesSha256": "248fa9beb22d98e497566cbfea0672a54ee920fd71cbb3f1dc7e999015cf8c2d"
+  },
+  {
+    "chapterId": 70,
+    "chapterNameTa": "மன்னரைச் சேர்ந்து ஒழுகல்",
+    "wikisourceTitle": "மன்னரைச் சேர்ந்து ஒழுகல்",
+    "revision": 1531681,
+    "linesSha256": "8547ce77c782e5e2aeed7510b105dbf05d18fdbe88a84422fc8639f01c4f247e"
+  },
+  {
+    "chapterId": 71,
+    "chapterNameTa": "குறிப்பறிதல்",
+    "wikisourceTitle": "குறிப்பு அறிதல்",
+    "revision": 1531682,
+    "linesSha256": "26bfd0f621aa67b8fdad0feb9cb34990073c1a66e0537d444492566b1150b3b9"
+  },
+  {
+    "chapterId": 72,
+    "chapterNameTa": "அவை அறிதல்",
+    "wikisourceTitle": "அவை அறிதல்",
+    "revision": 1531683,
+    "linesSha256": "506868616b4227a2e8cbc12f444da83d07cdef2882bb2301570475b60f9d9a46"
+  },
+  {
+    "chapterId": 73,
+    "chapterNameTa": "அவை அஞ்சாமை",
+    "wikisourceTitle": "அவை அஞ்சாமை",
+    "revision": 1531684,
+    "linesSha256": "2759b747e2ab5cbd434e3dcda3135aedda6f25575acf7546ad0474b05e271de7"
+  },
+  {
+    "chapterId": 74,
+    "chapterNameTa": "நாடு",
+    "wikisourceTitle": "நாடு",
+    "revision": 1531685,
+    "linesSha256": "0bceffb96ea461f6ce855f6615c44f6a436b1734afe68f3cd23feb0b3c74f941"
+  },
+  {
+    "chapterId": 75,
+    "chapterNameTa": "அரண்",
+    "wikisourceTitle": "அரண்",
+    "revision": 1531700,
+    "linesSha256": "264fa38ee33704628f4f90499c75cfe80d084bdf6298091c3e66e19a52eb2074"
+  },
+  {
+    "chapterId": 76,
+    "chapterNameTa": "பொருள் செயல்வகை",
+    "wikisourceTitle": "பொருள் செயல் வகை",
+    "revision": 1531702,
+    "linesSha256": "d7e52d34edd2586a215e45946a669a28b3d5fd621b5750a3837525544459de19"
+  },
+  {
+    "chapterId": 77,
+    "chapterNameTa": "படை மாட்சி",
+    "wikisourceTitle": "படை மாட்சி",
+    "revision": 1531703,
+    "linesSha256": "0e72dec54abbc289bcf28067e75120ebffdbc12faa45549861935974e1663612"
+  },
+  {
+    "chapterId": 78,
+    "chapterNameTa": "படைச் செருக்கு",
+    "wikisourceTitle": "படைச் செருக்கு",
+    "revision": 1531704,
+    "linesSha256": "50c6c8c6f936589a492df9794bd5ec78e1ebd2fb9660e17725f5602d0bd45403"
+  },
+  {
+    "chapterId": 79,
+    "chapterNameTa": "நட்பு",
+    "wikisourceTitle": "நட்பு",
+    "revision": 1531705,
+    "linesSha256": "6107edd3902b51180d1dab6674b95004d4b01578ea7a5fd107c9e91e8609aa3f"
+  },
+  {
+    "chapterId": 80,
+    "chapterNameTa": "நட்பாராய்தல்",
+    "wikisourceTitle": "நட்பு ஆராய்தல்",
+    "revision": 1531706,
+    "linesSha256": "3efd429e932b8ed647ac6c5c7d6074ede1f06d5b63b15be6688265f380c3325e"
+  },
+  {
+    "chapterId": 81,
+    "chapterNameTa": "பழைமை",
+    "wikisourceTitle": "பழைமை",
+    "revision": 1531707,
+    "linesSha256": "b3eb00ca0670e107bc6410b842beba12762ed6464dbb8aa18b3a2ee82d455e9e"
+  },
+  {
+    "chapterId": 82,
+    "chapterNameTa": "தீ நட்பு",
+    "wikisourceTitle": "தீ நட்பு",
+    "revision": 1531708,
+    "linesSha256": "562bba469fb3b0ae44963d16a7ca8559778f3e275780c38925bc7cc2c52b6928"
+  },
+  {
+    "chapterId": 83,
+    "chapterNameTa": "கூடா நட்பு",
+    "wikisourceTitle": "கூடா நட்பு",
+    "revision": 1531709,
+    "linesSha256": "d38260b43b3d4864a0a8810f3bd9a93766e7fee69365c892ba069e3a086334f4"
+  },
+  {
+    "chapterId": 84,
+    "chapterNameTa": "பேதைமை",
+    "wikisourceTitle": "பேதைமை",
+    "revision": 1531710,
+    "linesSha256": "eee5e767af08027fa1a00046fe761a292f8227721403624974f1065536672e1b"
+  },
+  {
+    "chapterId": 85,
+    "chapterNameTa": "புல்லறிவாண்மை",
+    "wikisourceTitle": "புல்லறிவாண்மை",
+    "revision": 1531711,
+    "linesSha256": "97eff1dd9dcb1b441dbb8cb775f7a11bb268453308553da6df7dd1b0b106d723"
+  },
+  {
+    "chapterId": 86,
+    "chapterNameTa": "இகல்",
+    "wikisourceTitle": "இகல்",
+    "revision": 1531712,
+    "linesSha256": "6b9d10d220703a1f23a5f9313058367f842fa41be5b16804c94e3c7e4ced990c"
+  },
+  {
+    "chapterId": 87,
+    "chapterNameTa": "பகை மாட்சி",
+    "wikisourceTitle": "பகை மாட்சி",
+    "revision": 1531713,
+    "linesSha256": "65eecaac83f00e6baee8f763df1dd04e602e6691875917e1935a185e1808822e"
+  },
+  {
+    "chapterId": 88,
+    "chapterNameTa": "பகைத்திறம் தெரிதல்",
+    "wikisourceTitle": "பகைத் திறம் தெளிதல்",
+    "revision": 1531714,
+    "linesSha256": "bcc3745e4806df9556c114726dc5051d1fc002b650dfa82dd2f307fbda89e339"
+  },
+  {
+    "chapterId": 89,
+    "chapterNameTa": "உட்பகை",
+    "wikisourceTitle": "உட்பகை",
+    "revision": 1531715,
+    "linesSha256": "8be4489fc0fba88ae746f6a4b109b4aaaacd20ce8012f5add68c16f9438eee6e"
+  },
+  {
+    "chapterId": 90,
+    "chapterNameTa": "பெரியாரைப் பிழையாமை",
+    "wikisourceTitle": "பெரியோரைப் பிழையாமை",
+    "revision": 1531716,
+    "linesSha256": "8ec6a0cde2d5ec83d9fffc9975a1a317fb38dd50a785da8b9f2607278b03a12f"
+  },
+  {
+    "chapterId": 91,
+    "chapterNameTa": "பெண்வழிச் சேறல்",
+    "wikisourceTitle": "பெண்வழிச் சேறல்",
+    "revision": 1531717,
+    "linesSha256": "ee0a4167c730df09d7d7f1f715ec33d3fdf9304f0070aacc10350b6bf0bce0b4"
+  },
+  {
+    "chapterId": 92,
+    "chapterNameTa": "வரைவின் மகளிர்",
+    "wikisourceTitle": "வரைவின் மகளிர்",
+    "revision": 1531718,
+    "linesSha256": "811fd61a6a52057ecc48723fe517f34eb6d194af45b04a8b7e832fe6f69dbdb3"
+  },
+  {
+    "chapterId": 93,
+    "chapterNameTa": "கள்ளுண்ணாமை",
+    "wikisourceTitle": "கள் உண்ணாமை",
+    "revision": 1531719,
+    "linesSha256": "d30483dddbe4fcab348f6921a2c519a75721874b25fd9a9f265c289ddc2def12"
+  },
+  {
+    "chapterId": 94,
+    "chapterNameTa": "சூது",
+    "wikisourceTitle": "சூது",
+    "revision": 1531720,
+    "linesSha256": "d0c44f876b2b09fbbefe14757e781f20bd8fde49b1f06d73072c1d2e21d580d9"
+  },
+  {
+    "chapterId": 95,
+    "chapterNameTa": "மருந்து",
+    "wikisourceTitle": "மருந்து",
+    "revision": 1531721,
+    "linesSha256": "58b5928b76ea781fe09f4624d35fa325f83dd80ba0c7ac43f2f00b14103d8740"
+  },
+  {
+    "chapterId": 96,
+    "chapterNameTa": "குடிமை",
+    "wikisourceTitle": "குடிமை",
+    "revision": 1531722,
+    "linesSha256": "39eab4e909e4609a1a73c740d76ab694b777a9d526cbbba3772107382b279825"
+  },
+  {
+    "chapterId": 97,
+    "chapterNameTa": "மானம்",
+    "wikisourceTitle": "மானம்",
+    "revision": 1531723,
+    "linesSha256": "d253b4f9a8eda870190f765fe3d45974978c1e698c4fa61e331276e3a296d219"
+  },
+  {
+    "chapterId": 98,
+    "chapterNameTa": "பெருமை",
+    "wikisourceTitle": "பெருமை",
+    "revision": 1531724,
+    "linesSha256": "c57006eea6ab7548a97d96b554be08e9b173f578e4fd3535c9ea788960e65717"
+  },
+  {
+    "chapterId": 99,
+    "chapterNameTa": "சான்றாண்மை",
+    "wikisourceTitle": "சான்றாண்மை",
+    "revision": 1531726,
+    "linesSha256": "d9f4017ffd26d496e8e1ce0fa8935feb40eb00f891795ffadfdfab6e55e044f8"
+  },
+  {
+    "chapterId": 100,
+    "chapterNameTa": "பண்புடைமை",
+    "wikisourceTitle": "பண்பு உடைமை",
+    "revision": 1531727,
+    "linesSha256": "aed6b065ee061b496f460923b6e971e59d4f2015a50df6f767ebf5e9971b299b"
+  },
+  {
+    "chapterId": 101,
+    "chapterNameTa": "நன்றியில் செல்வம்",
+    "wikisourceTitle": "நன்றி இல் செல்வம்",
+    "revision": 1531728,
+    "linesSha256": "07ff7dd63211c6cb208790c1cc793488d34b74e85c498908c222c46bb9c5637f"
+  },
+  {
+    "chapterId": 102,
+    "chapterNameTa": "நாணுடைமை",
+    "wikisourceTitle": "நாண் உடைமை",
+    "revision": 1531729,
+    "linesSha256": "a623d1c08b58615e87946eae735cfb084689b08ce01ee2eb3cc2d01ae4c0b947"
+  },
+  {
+    "chapterId": 103,
+    "chapterNameTa": "குடிசெயல் வகை",
+    "wikisourceTitle": "குடி செயல் வகை",
+    "revision": 1531730,
+    "linesSha256": "f7e02c214f060fbff94c920dd7b6033aceb6f9f37e64fa566cc5692d2aa4d361"
+  },
+  {
+    "chapterId": 104,
+    "chapterNameTa": "உழவு",
+    "wikisourceTitle": "உழவு",
+    "revision": 1531731,
+    "linesSha256": "bf29162bc82afddbab079e956f9706e6be3fb22fbdebe8c0dc8e0ce06d2985fb"
+  },
+  {
+    "chapterId": 105,
+    "chapterNameTa": "நல்குரவு",
+    "wikisourceTitle": "நல்குரவு",
+    "revision": 1531732,
+    "linesSha256": "2a840cd00b57fec4c537b7ebda2df8686f506701eb5d991c663e01181da1c4ee"
+  },
+  {
+    "chapterId": 106,
+    "chapterNameTa": "இரவு",
+    "wikisourceTitle": "இரவு",
+    "revision": 1531733,
+    "linesSha256": "e97780439cfcb52ab0bfbf8681f01292ee5241381a13e7b280c45e93beae3c05"
+  },
+  {
+    "chapterId": 107,
+    "chapterNameTa": "இரவச்சம்",
+    "wikisourceTitle": "இரவு அச்சம்",
+    "revision": 1531734,
+    "linesSha256": "8c8acb658713b1b3b6b770082dc7251a952c249094be3fb739575770051dacc7"
+  },
+  {
+    "chapterId": 108,
+    "chapterNameTa": "கயமை",
+    "wikisourceTitle": "கயமை",
+    "revision": 1531735,
+    "linesSha256": "6b343fbb0dbf3eb9d5f4f358ca3abd1baf3e978a2dd6a758a40c0f2019d624b3"
+  },
+  {
+    "chapterId": 109,
+    "chapterNameTa": "தகை அணங்குறுத்தல்",
+    "wikisourceTitle": "தகையணங்கு உறுத்தல்",
+    "revision": 1531737,
+    "linesSha256": "dafd0f1a259a321ea9bada93c8cd0b0ebe4cee52ec54030b6877804531f34bc9"
+  },
+  {
+    "chapterId": 110,
+    "chapterNameTa": "குறிப்பறிதல்",
+    "wikisourceTitle": "குறிப்பு அறிதல்",
+    "revision": 1531738,
+    "linesSha256": "ad6316f64544fb66d2583acee66bb9b7cdeda42558931ed3f66f0d8626a1c175"
+  },
+  {
+    "chapterId": 111,
+    "chapterNameTa": "புணர்ச்சி மகிழ்தல்",
+    "wikisourceTitle": "புணர்ச்சி மகிழ்தல்",
+    "revision": 1531739,
+    "linesSha256": "06a241258eb18160ab3a020b8310bcfa5083cb1d105c6ba110463968f24bb4ff"
+  },
+  {
+    "chapterId": 112,
+    "chapterNameTa": "நலம் புனைந்து உரைத்தல்",
+    "wikisourceTitle": "நலம் புனைந்து உரைத்தல்",
+    "revision": 1531740,
+    "linesSha256": "85cfeb3f9ed0ea2cab54060756f68486b0d7f88f9ab25d5285e40f257c79ace5"
+  },
+  {
+    "chapterId": 113,
+    "chapterNameTa": "காதற் சிறப்புரைத்தல்",
+    "wikisourceTitle": "காதல் சிறப்பு உரைத்தல்",
+    "revision": 1531754,
+    "linesSha256": "162253890913c038ca640e8052148eb6fa61010653865379eeeb5c8f427a59ef"
+  },
+  {
+    "chapterId": 114,
+    "chapterNameTa": "நாணுத் துறவுரைத்தல்",
+    "wikisourceTitle": "நானுத் துறவு உரைத்தல்",
+    "revision": 1531755,
+    "linesSha256": "b490ad1ff8fc121c6826d449a32c8bfab70be5c20f60fb3121cfc50dd9d4c59f"
+  },
+  {
+    "chapterId": 115,
+    "chapterNameTa": "அலர் அறிவுறுத்தல்",
+    "wikisourceTitle": "அலர் அறிவுறுத்தல்",
+    "revision": 1531756,
+    "linesSha256": "faa66f568f1908074de69656bb27623245c300375e1632213ea73d6419a90587"
+  },
+  {
+    "chapterId": 116,
+    "chapterNameTa": "பிரிவு ஆற்றாமை",
+    "wikisourceTitle": "பிரிவு ஆற்றாமை",
+    "revision": 1531757,
+    "linesSha256": "7722786e0a100ce9a6cc5cb68422cf34073d22c559b7f92aab706e0c27917f99"
+  },
+  {
+    "chapterId": 117,
+    "chapterNameTa": "படர்மெலிந் திரங்கல்",
+    "wikisourceTitle": "படர் மெலிந்து இரங்கல்",
+    "revision": 1531759,
+    "linesSha256": "9e194ae419999ad106926722e6abc25df9cb7cff928621d64681c0b9ff082a83"
+  },
+  {
+    "chapterId": 118,
+    "chapterNameTa": "கண் விதுப்பழிதல்",
+    "wikisourceTitle": "கண் விதுப்பு அழிதல்",
+    "revision": 1531760,
+    "linesSha256": "0f6a7562f8bbd8b3ff8068b5aaad7ee25154cdc960c4640666cd3750af30bc66"
+  },
+  {
+    "chapterId": 119,
+    "chapterNameTa": "பசப்புறு பருவரல்",
+    "wikisourceTitle": "பசப்புறு பருவரல்",
+    "revision": 1531761,
+    "linesSha256": "385ec2fe55bac09c81b37aeae230c768a42e51a2fc69bdb9cb7c069f2c32fdf1"
+  },
+  {
+    "chapterId": 120,
+    "chapterNameTa": "தனிப்படர் மிகுதி",
+    "wikisourceTitle": "தனிப்படர் மிகுதி",
+    "revision": 1531762,
+    "linesSha256": "22ee946c0f8dee7257a64c5f6a659026d8dbedb1b2a4a04f400c4874de8c1c92"
+  },
+  {
+    "chapterId": 121,
+    "chapterNameTa": "நினைந்தவர் புலம்பல்",
+    "wikisourceTitle": "நினைந்தவர் புலம்பல்",
+    "revision": 1531763,
+    "linesSha256": "8acff8242439a20fdd8a58f7236a25a2ca0a67757856f9afc2679a93194110cd"
+  },
+  {
+    "chapterId": 122,
+    "chapterNameTa": "கனவுநிலை உரைத்தல்",
+    "wikisourceTitle": "கனவு நிலை உரைத்தல்",
+    "revision": 1531764,
+    "linesSha256": "fd2c6658af484dd6c8e4f03445a8e51eab9ddfac533d1361145d55500ce9e48b"
+  },
+  {
+    "chapterId": 123,
+    "chapterNameTa": "பொழுதுகண்டு இரங்கல்",
+    "wikisourceTitle": "பொழுது கண்டு இரங்கல்",
+    "revision": 1531765,
+    "linesSha256": "018abce671ce9a0c457a1c8115f85a542543e909b5f93e3f9fc2d2c830d505a0"
+  },
+  {
+    "chapterId": 124,
+    "chapterNameTa": "உறுப்புநலன் அழிதல்",
+    "wikisourceTitle": "உறுப்பு நலன் அழிதல்",
+    "revision": 1531766,
+    "linesSha256": "fd283750e42c605453fa34834e4c4f4fd8a8b780f4446c29f23af5d2ff766598"
+  },
+  {
+    "chapterId": 125,
+    "chapterNameTa": "நெஞ்சொடு கிளத்தல்",
+    "wikisourceTitle": "நெஞ்சொடு கிளத்தல்",
+    "revision": 1531767,
+    "linesSha256": "366901100e070e27e0d7e68e05e3560fb4ed1ece14bc8d26f93c103acca46b02"
+  },
+  {
+    "chapterId": 126,
+    "chapterNameTa": "நிறையழிதல்",
+    "wikisourceTitle": "நிறை அழிதல்",
+    "revision": 1531768,
+    "linesSha256": "319b616be930280aac8717c3008154962b70d8395b99fc25da689553e8a20d80"
+  },
+  {
+    "chapterId": 127,
+    "chapterNameTa": "அவர்வயின் விதும்பல்",
+    "wikisourceTitle": "அவர் வயின் விதும்பல்",
+    "revision": 1531769,
+    "linesSha256": "b858db4ea51181ac1f26b3f566344819094fc333636df625bd911fa48d960595"
+  },
+  {
+    "chapterId": 128,
+    "chapterNameTa": "குறிப்பறிவுறுத்தல்",
+    "wikisourceTitle": "குறிப்பு அறிவுறுத்தல்",
+    "revision": 1531770,
+    "linesSha256": "00f8638961e05eb4ea33db57e93b3c13c84992daebe6f11bbb5683e0cf896035"
+  },
+  {
+    "chapterId": 129,
+    "chapterNameTa": "புணர்ச்சி விதும்பல்",
+    "wikisourceTitle": "புணர்ச்சி விதும்பல்",
+    "revision": 1531773,
+    "linesSha256": "3f377f20d714f8ab2d8a5a4da9bed9f596c983d9a76f7543c71c91afbb4e2c45"
+  },
+  {
+    "chapterId": 130,
+    "chapterNameTa": "நெஞ்சொடு புலத்தல்",
+    "wikisourceTitle": "நெஞ்சொடு புலத்தல்",
+    "revision": 1531774,
+    "linesSha256": "5e6ec408c01cf384c677364af006e16f8f41b3c726808134aeed6eb7bc084e1c"
+  },
+  {
+    "chapterId": 131,
+    "chapterNameTa": "புலவி",
+    "wikisourceTitle": "புலவி",
+    "revision": 1531775,
+    "linesSha256": "871ba020b0ef07213332ee498e392cd738784b657f5ce699fe4b959447a62f58"
+  },
+  {
+    "chapterId": 132,
+    "chapterNameTa": "புலவி நுணுக்கம்",
+    "wikisourceTitle": "புலவி நுணுக்கம்",
+    "revision": 1531776,
+    "linesSha256": "2a679aec59125e108084f02581c4acc7e9b1c6bc30ffb67f29a42f612fe2e583"
+  },
+  {
+    "chapterId": 133,
+    "chapterNameTa": "ஊடலுவகை",
+    "wikisourceTitle": "ஊடல் உவகை",
+    "revision": 1892622,
+    "linesSha256": "856e38ac7c5eef6ea3702f5e621ab11a195ec32043648d72bd8cf6c9f6cc1faa"
+  }
+]

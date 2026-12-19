@@ -1,0 +1,650 @@
+[
+  {
+    "id": "anger-305",
+    "theme": "anger",
+    "verseId": 305,
+    "goal": "Pause before replying",
+    "examples": {
+      "en": "I’m angry and about to fire off a message.",
+      "ta": "கோபத்தில் உடனே பதில் அனுப்பப் போகிறேன்.",
+      "tanglish": "Kovathula ippo reply anuppa poren."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Unchecked anger can hurt the very person it rises in.",
+    "application": "The send button can wait while you decide what you actually want to say.",
+    "nextStep": "Put the phone down for a minute. Then write one sentence about what hurt you.",
+    "followUps": [
+      {
+        "id": "anger-304",
+        "label": "Recover a good moment"
+      },
+      {
+        "id": "anger-306",
+        "label": "Keep others out of the argument"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "anger-304",
+    "theme": "anger",
+    "verseId": 304,
+    "goal": "Recover a good moment",
+    "examples": {
+      "en": "One comment ruined a whole evening with my friends.",
+      "ta": "ஒரு பேச்சால் நண்பர்களுடன் இருந்த மகிழ்ச்சியே போய்விட்டது.",
+      "tanglish": "Oru comment nala friends kooda irundha sandhosham pochu."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Anger steals laughter and delight, behaving like an enemy close at hand.",
+    "application": "A hurtful comment deserves attention, but it needn’t take the rest of the evening.",
+    "nextStep": "Step outside for a breath. Decide whether to rejoin your friends or speak privately later.",
+    "followUps": [
+      {
+        "id": "anger-305",
+        "label": "Pause before replying"
+      },
+      {
+        "id": "anger-306",
+        "label": "Keep others out of the argument"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "anger-306",
+    "theme": "anger",
+    "verseId": 306,
+    "goal": "Keep others out of the argument",
+    "examples": {
+      "en": "I want everyone in the group to take my side.",
+      "ta": "எங்கள் சண்டையில் எல்லோரும் என் பக்கம் நிற்க வேண்டும் என்று நினைக்கிறேன்.",
+      "tanglish": "Enga sandaila ellarum en pakkam nikkannum pola irukku."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Anger can burn through the relationships that would otherwise keep us afloat.",
+    "application": "Pulling friends into a public argument could hurt people who were ready to help.",
+    "nextStep": "Pause the group thread. Ask one trusted friend to listen without passing messages.",
+    "followUps": [
+      {
+        "id": "anger-305",
+        "label": "Pause before replying"
+      },
+      {
+        "id": "anger-304",
+        "label": "Recover a good moment"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "ridicule-151",
+    "theme": "ridicule",
+    "verseId": 151,
+    "goal": "Respond with dignity",
+    "examples": {
+      "en": "A classmate made a joke about me in front of everyone.",
+      "ta": "வகுப்பில் எல்லார் முன்னாலும் என்னைக் கிண்டல் செய்தார்கள்.",
+      "tanglish": "Class la ellar munnadiyum enna kalaichaanga."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "The earth bears those who dig into it. Bearing an insult patiently takes strength.",
+    "application": "You can keep your composure while making the boundary clear.",
+    "nextStep": "Say “Please stop joking about me.” If it continues, step away and tell someone you trust.",
+    "followUps": [
+      {
+        "id": "ridicule-156",
+        "label": "Resist a public comeback"
+      },
+      {
+        "id": "ridicule-157",
+        "label": "Handle repeated teasing"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "ridicule-156",
+    "theme": "ridicule",
+    "verseId": 156,
+    "goal": "Resist a public comeback",
+    "examples": {
+      "en": "I have the perfect comeback to embarrass them.",
+      "ta": "அவர்களைப் பதிலுக்கு அவமானப்படுத்த ஒரு வழி தோன்றுகிறது.",
+      "tanglish": "Avangala thiruppi asingapadutha oru idea irukku."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "The thrill of retaliation is short. The respect earned by restraint can last.",
+    "application": "A quick laugh from the group may leave you dealing with a bigger argument.",
+    "nextStep": "Delete the comeback. Say “That crossed a line.” Ask for support if it happens again.",
+    "followUps": [
+      {
+        "id": "ridicule-151",
+        "label": "Respond with dignity"
+      },
+      {
+        "id": "ridicule-157",
+        "label": "Handle repeated teasing"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "ridicule-157",
+    "theme": "ridicule",
+    "verseId": 157,
+    "goal": "Handle repeated teasing",
+    "examples": {
+      "en": "They keep teasing me and I want to hurt them back.",
+      "ta": "தொடர்ந்து கேலி செய்கிறார்கள். பதிலுக்கு நானும் காயப்படுத்த நினைக்கிறேன்.",
+      "tanglish": "Thirumba thirumba kalaikkaraanga, naanum thiruppi hurt pannalaama?"
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Being wronged and feeling pain still leave us a choice about doing harm in return.",
+    "application": "You can protect yourself and get help without joining the ridicule.",
+    "nextStep": "Leave the chat, keep a record if safe, and ask a trusted adult or teacher to help stop it.",
+    "followUps": [
+      {
+        "id": "ridicule-151",
+        "label": "Respond with dignity"
+      },
+      {
+        "id": "ridicule-156",
+        "label": "Resist a public comeback"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "regret-129",
+    "theme": "regret",
+    "verseId": 129,
+    "goal": "Repair hurtful words",
+    "examples": {
+      "en": "I called my friend a name and I feel awful.",
+      "ta": "நண்பரைத் திட்டிவிட்டேன். இப்போது வருத்தமாக இருக்கிறது.",
+      "tanglish": "Friend ah thittiten, ippo romba varuthama irukku."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Cruel words can leave a mark long after a physical wound would have healed.",
+    "application": "A direct apology acknowledges what happened and gives the other person room to respond.",
+    "nextStep": "Name the words you regret, apologise, and give your friend time.",
+    "followUps": [
+      {
+        "id": "regret-655",
+        "label": "Change a repeated mistake"
+      },
+      {
+        "id": "regret-190",
+        "label": "Recognise my part"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "regret-655",
+    "theme": "regret",
+    "verseId": 655,
+    "goal": "Change a repeated mistake",
+    "examples": {
+      "en": "I keep making the same mistake after saying sorry.",
+      "ta": "மன்னிப்புக் கேட்ட பிறகும் அதே தவறை மீண்டும் செய்கிறேன்.",
+      "tanglish": "Sorry solliyum adhe thappa thirumba panren."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Avoid actions likely to bring regret. If one happens, take care to prevent a repeat.",
+    "application": "An apology becomes more credible when a habit changes.",
+    "nextStep": "Identify the moment just before the mistake and choose a different action for next time.",
+    "followUps": [
+      {
+        "id": "regret-129",
+        "label": "Repair hurtful words"
+      },
+      {
+        "id": "regret-190",
+        "label": "Recognise my part"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "regret-190",
+    "theme": "regret",
+    "verseId": 190,
+    "goal": "Recognise my part",
+    "examples": {
+      "en": "I blamed her and now I see I did it too.",
+      "ta": "அவளைக் குறை சொன்னேன். நானும் அதையே செய்திருக்கிறேன்.",
+      "tanglish": "Avala kurai sonnen, naanum adhe pannirukken."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Seeing our own faults as clearly as we see others’ can spare us trouble.",
+    "application": "You can own your part in the disagreement even if the rest is unresolved.",
+    "nextStep": "Start with “I blamed you for something I did too. I’m sorry.”",
+    "followUps": [
+      {
+        "id": "regret-129",
+        "label": "Repair hurtful words"
+      },
+      {
+        "id": "regret-655",
+        "label": "Change a repeated mistake"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "broken-trust-293",
+    "theme": "broken-trust",
+    "verseId": 293,
+    "goal": "Correct a lie",
+    "examples": {
+      "en": "I lied to a close friend and it keeps bothering me.",
+      "ta": "நெருங்கிய நண்பரிடம் பொய் சொன்னது மனதை உறுத்துகிறது.",
+      "tanglish": "Close friend kitta poi sonnadhu manasa uruthudhu."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "A deliberate lie can trouble the conscience of the person who told it.",
+    "application": "The discomfort can prompt you to correct what you said.",
+    "nextStep": "If it is safe, speak privately and give the correct account without excuses.",
+    "followUps": [
+      {
+        "id": "broken-trust-505",
+        "label": "Judge change by actions"
+      },
+      {
+        "id": "broken-trust-509",
+        "label": "Decide what to share"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "broken-trust-505",
+    "theme": "broken-trust",
+    "verseId": 505,
+    "goal": "Judge change by actions",
+    "examples": {
+      "en": "They broke a promise and now they want my trust back.",
+      "ta": "வாக்கை மீறிவிட்டு மீண்டும் நம்பச் சொல்கிறார்கள்.",
+      "tanglish": "Sonna pecha kaapathala, ippo marubadi namba solraanga."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "What people do gives a measure of their character.",
+    "application": "One apology gives less information than a pattern of keeping commitments.",
+    "nextStep": "Choose a small commitment you can check before trusting them with anything sensitive.",
+    "followUps": [
+      {
+        "id": "broken-trust-293",
+        "label": "Correct a lie"
+      },
+      {
+        "id": "broken-trust-509",
+        "label": "Decide what to share"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "broken-trust-509",
+    "theme": "broken-trust",
+    "verseId": 509,
+    "goal": "Decide what to share",
+    "examples": {
+      "en": "A friend shared my secret. How much can I tell them now?",
+      "ta": "என் ரகசியத்தை நண்பர் சொல்லிவிட்டார். இனி என்ன பகிரலாம்?",
+      "tanglish": "En secret ah friend sollitaanga. Inime enna share panradhu?"
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Look carefully before placing trust, then decide what can be entrusted to that person.",
+    "application": "You can choose different levels of trust for different parts of your life.",
+    "nextStep": "Keep private details to yourself for now and explain what you need kept confidential.",
+    "followUps": [
+      {
+        "id": "broken-trust-293",
+        "label": "Correct a lie"
+      },
+      {
+        "id": "broken-trust-505",
+        "label": "Judge change by actions"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "jealousy-161",
+    "theme": "jealousy",
+    "verseId": 161,
+    "goal": "Notice comparison",
+    "examples": {
+      "en": "I keep comparing myself with the top student.",
+      "ta": "முதல் மதிப்பெண் எடுத்தவருடன் என்னை ஒப்பிட்டுக்கொண்டே இருக்கிறேன்.",
+      "tanglish": "Topper oda ennai compare pannitte irukken."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Making freedom from envy a habit is a discipline of the heart.",
+    "application": "A comparison can reveal a skill you want to develop.",
+    "nextStep": "Write down one thing you want to improve and one way to practise it today.",
+    "followUps": [
+      {
+        "id": "jealousy-163",
+        "label": "Handle a friend’s success"
+      },
+      {
+        "id": "jealousy-164",
+        "label": "Avoid acting on envy"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "jealousy-163",
+    "theme": "jealousy",
+    "verseId": 163,
+    "goal": "Handle a friend’s success",
+    "examples": {
+      "en": "I feel jealous that my friend won the prize.",
+      "ta": "நண்பர் பரிசு பெற்றதால் எனக்குப் பொறாமையாக இருக்கிறது.",
+      "tanglish": "Friend prize vaanginadhala enakku poraamaiya irukku."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Resenting another person’s gains can draw attention away from our own growth and conduct.",
+    "application": "You can feel disappointed about your result and still recognise your friend’s work.",
+    "nextStep": "Give yourself a moment, then mention one specific thing your friend did well.",
+    "followUps": [
+      {
+        "id": "jealousy-161",
+        "label": "Notice comparison"
+      },
+      {
+        "id": "jealousy-164",
+        "label": "Avoid acting on envy"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "jealousy-164",
+    "theme": "jealousy",
+    "verseId": 164,
+    "goal": "Avoid acting on envy",
+    "examples": {
+      "en": "I’m tempted to spread a rumour about the person who got selected.",
+      "ta": "தேர்வானவரைப் பற்றி வதந்தி பரப்பத் தோன்றுகிறது.",
+      "tanglish": "Select aanavanga pathi rumour spread panna thonudhu."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Recognising the harm envy can cause helps people resist acting unfairly.",
+    "application": "A rumour could hurt someone while leaving your disappointment unresolved.",
+    "nextStep": "Leave the message unsent. Ask the organiser for feedback on your own application.",
+    "followUps": [
+      {
+        "id": "jealousy-161",
+        "label": "Notice comparison"
+      },
+      {
+        "id": "jealousy-163",
+        "label": "Handle a friend’s success"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "exam-failure-619",
+    "theme": "exam-failure",
+    "verseId": 619,
+    "goal": "Value the effort",
+    "examples": {
+      "en": "I studied hard and still failed my exam.",
+      "ta": "நன்றாகப் படித்தும் தேர்வில் தோற்றுவிட்டேன்.",
+      "tanglish": "Nalla padichum exam la fail aayitten."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Even when the outcome goes against us, effort can bring a return of its own.",
+    "application": "Your work may have built skills that one mark fails to capture.",
+    "nextStep": "Find one question you solved better this time and one you want help with.",
+    "followUps": [
+      {
+        "id": "exam-failure-391",
+        "label": "Find gaps in understanding"
+      },
+      {
+        "id": "exam-failure-414",
+        "label": "Ask for help after a setback"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "exam-failure-391",
+    "theme": "exam-failure",
+    "verseId": 391,
+    "goal": "Find gaps in understanding",
+    "examples": {
+      "en": "I memorised everything but couldn’t apply it in the test.",
+      "ta": "மனப்பாடம் செய்தும் தேர்வில் பயன்படுத்த முடியவில்லை.",
+      "tanglish": "Manappaadam panniyum test la apply panna mudiyala."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Learn thoroughly and put what you learn into practice.",
+    "application": "A missed application question can show where recall needs to become understanding.",
+    "nextStep": "Redo one problem without notes and explain each step aloud.",
+    "followUps": [
+      {
+        "id": "exam-failure-619",
+        "label": "Value the effort"
+      },
+      {
+        "id": "exam-failure-414",
+        "label": "Ask for help after a setback"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "exam-failure-414",
+    "theme": "exam-failure",
+    "verseId": 414,
+    "goal": "Ask for help after a setback",
+    "examples": {
+      "en": "I failed maths and I’m embarrassed to ask my teacher.",
+      "ta": "கணிதத்தில் தோற்றதால் ஆசிரியரிடம் உதவி கேட்கத் தயக்கமாக இருக்கிறது.",
+      "tanglish": "Maths la fail aayitten, teacher kitta help kekka thayakama irukku."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Listening and learning from others can give support when our footing is uncertain.",
+    "application": "A specific question can make a difficult first conversation easier.",
+    "nextStep": "Bring one marked problem and ask where your reasoning first went off track.",
+    "followUps": [
+      {
+        "id": "exam-failure-619",
+        "label": "Value the effort"
+      },
+      {
+        "id": "exam-failure-391",
+        "label": "Find gaps in understanding"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "procrastination-671",
+    "theme": "procrastination",
+    "verseId": 671,
+    "goal": "Move from planning to action",
+    "examples": {
+      "en": "I’ve made a timetable but I still haven’t started.",
+      "ta": "அட்டவணை போட்டும் இன்னும் தொடங்கவில்லை.",
+      "tanglish": "Timetable pottum innum aarambikkala."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Deliberation should end in a decision. Letting that decision sit idle wastes it.",
+    "application": "You already have a plan for the first task.",
+    "nextStep": "Open the assignment and write its first sentence now.",
+    "followUps": [
+      {
+        "id": "procrastination-672",
+        "label": "Choose what needs doing now"
+      },
+      {
+        "id": "procrastination-611",
+        "label": "Start something that feels hard"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "procrastination-672",
+    "theme": "procrastination",
+    "verseId": 672,
+    "goal": "Choose what needs doing now",
+    "examples": {
+      "en": "I keep doing small chores while a deadline gets closer.",
+      "ta": "கடைசி நாள் நெருங்கியும் சின்ன வேலைகளையே செய்கிறேன்.",
+      "tanglish": "Deadline nerungudhu aana chinna velaigal mattum panren."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Some work benefits from waiting. Urgent work loses out when delayed.",
+    "application": "Sorting by urgency can stop small errands from taking the whole afternoon.",
+    "nextStep": "Mark the task due first and spend the next ten minutes on it.",
+    "followUps": [
+      {
+        "id": "procrastination-671",
+        "label": "Move from planning to action"
+      },
+      {
+        "id": "procrastination-611",
+        "label": "Start something that feels hard"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "procrastination-611",
+    "theme": "procrastination",
+    "verseId": 611,
+    "goal": "Start something that feels hard",
+    "examples": {
+      "en": "This project feels too big so I keep avoiding it.",
+      "ta": "திட்டம் கடினமாகத் தெரிவதால் தள்ளிப்போடுகிறேன்.",
+      "tanglish": "Project kashtama irukku, adhaan thalli podren."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Difficulty need not discourage us. Sustained effort builds ability.",
+    "application": "One manageable part can give you a starting point.",
+    "nextStep": "Name the smallest part you can finish today and set aside five minutes to begin.",
+    "followUps": [
+      {
+        "id": "procrastination-671",
+        "label": "Move from planning to action"
+      },
+      {
+        "id": "procrastination-672",
+        "label": "Choose what needs doing now"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "friendship-786",
+    "theme": "friendship",
+    "verseId": 786,
+    "goal": "Recognise genuine care",
+    "examples": {
+      "en": "Everyone is friendly in class but I feel alone.",
+      "ta": "வகுப்பில் எல்லோரும் சிரித்துப் பேசினாலும் தனிமையாக உணர்கிறேன்.",
+      "tanglish": "Class la ellarum sirichu pesuraanga aana thaniya feel panren."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "Friendship goes deeper than a smile. It includes warmth felt within.",
+    "application": "Notice who listens and follows up when something matters to you.",
+    "nextStep": "Invite one person you feel comfortable with to spend a break together.",
+    "followUps": [
+      {
+        "id": "friendship-787",
+        "label": "Support a friend in trouble"
+      },
+      {
+        "id": "friendship-788",
+        "label": "Offer help quickly"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "friendship-787",
+    "theme": "friendship",
+    "verseId": 787,
+    "goal": "Support a friend in trouble",
+    "examples": {
+      "en": "My friend is making a risky choice. What can I say?",
+      "ta": "நண்பர் ஆபத்தான முடிவு எடுக்கிறார். என்ன சொல்லலாம்?",
+      "tanglish": "Friend risky decision edukkaranga. Enna solradhu?"
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "A friend helps steer someone away from harm and shares their difficulty when trouble comes.",
+    "application": "You can voice concern kindly and stay available while they look for help.",
+    "nextStep": "Explain what worries you in private and offer to go with them to a trusted adult.",
+    "followUps": [
+      {
+        "id": "friendship-786",
+        "label": "Recognise genuine care"
+      },
+      {
+        "id": "friendship-788",
+        "label": "Offer help quickly"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  },
+  {
+    "id": "friendship-788",
+    "theme": "friendship",
+    "verseId": 788,
+    "goal": "Offer help quickly",
+    "examples": {
+      "en": "My friend is struggling and I don’t know how to help.",
+      "ta": "நண்பர் சிரமப்படுகிறார். எப்படி உதவுவது என்று தெரியவில்லை.",
+      "tanglish": "Friend kashtapaduraanga, eppadi help panradhu nu theriyala."
+    },
+    "aliases": [],
+    "language": "en",
+    "meaning": "A friend responds to distress as readily as a hand reaches to catch slipping clothing.",
+    "application": "An immediate, specific offer can make it easier to accept help.",
+    "nextStep": "Ask “Would it help if I sat with you or called someone for you?”",
+    "followUps": [
+      {
+        "id": "friendship-786",
+        "label": "Recognise genuine care"
+      },
+      {
+        "id": "friendship-787",
+        "label": "Support a friend in trouble"
+      }
+    ],
+    "reviewStatus": "unreviewed"
+  }
+]

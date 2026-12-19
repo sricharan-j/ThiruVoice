@@ -1,0 +1,23 @@
+ThiruVoice attribution and modification notice
+
+திருக்குறள் (Thirukkural) by திருவள்ளுவர் (Thiruvalluvar).
+Original Tamil text and chapter metadata from tk120404/thirukkural and contributors.
+https://github.com/tk120404/thirukkural/tree/cf3ff6c5a73c23b4092913156830457caab65fd4
+Apache License 2.0. A copy accompanies this file as thirukkural-Apache-2.0.txt.
+The upstream README credits http://www.thirukkural.com/ and
+http://www.gokulnath.com/thirukurals as references.
+
+ThiruVoice has modified the data. It extracts Number, Line1 and Line2, joins
+Tamil chapter and book names and numbers from detail.json, renames fields,
+adds source links and omits translations, commentary and transliterations.
+The original repository has no separate NOTICE file at this revision.
+
+Nine readings (483, 599, 851, 913, 957, 1117, 1118, 1192, 1321) come from
+திருக்குறள், மூலம், 1997, digitised by Tamil Wikisource contributors.
+The edition identifies a CC0 1.0 dedication.
+https://ta.wikisource.org/w/index.php?oldid=1892628
+https://creativecommons.org/publicdomain/zero/1.0/
+Each affected record links to the exact chapter revision used. The source
+distribution records both readings in data/reference/variants.json.
+
+ThiruVoice's draft guidance is separate from the original work.
