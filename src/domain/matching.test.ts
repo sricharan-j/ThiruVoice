@@ -22,6 +22,12 @@ describe('local pilot ranking', () => {
     expect(normalize('கோபம்')).not.toBe(normalize('கபம்'))
   })
 
+  it('ignores negated anger and counts each distinct signal once', () => {
+    const rows = rankGuides('I am not angry, just embarrassed, embarrassed', candidates)
+    expect(rows[0]).toMatchObject({ score: 6, evidence: ['just embarrassed', 'embarrassed'] })
+    expect(rows.find(row => row.guide.id === '305-pause')?.score).toBe(0)
+  })
+
   it('does not match substrings or invent evidence for unrelated questions', () => {
     for (const query of ['I saw a mangrove', 'What is the capital of Japan?']) {
       expect(rankGuides(query, candidates).every((row) => row.score === 0)).toBe(true)

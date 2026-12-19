@@ -28,6 +28,8 @@ describe('Milestone 1 fixtures', () => {
     ['I am not angry, just embarrassed.', 151],
     ['I’m about to send something harsh.', 305],
     ['naan thappa pesiten', 129],
+    ['avan enna kalaichan', 151],
+    ['கோபத்தை எப்படி அடக்குவது?', 305],
   ])('matches %s', async (text, verseId) => {
     expect(await ask({ text, replyLanguage: 'en' })).toMatchObject({ kind: 'answer', verseId, mode: 'fixture' })
   })
@@ -61,6 +63,8 @@ describe('Milestone 1 fixtures', () => {
   })
 
   it('routes a repeated incident and respects a new goal', async () => {
+    expect(await ask({ text: 'naan thappa pesiten', replyLanguage: 'en', previousVerseId: 305, previousGoal: 'cool-down' }))
+      .toMatchObject({ kind: 'answer', guideId: '129-repair' })
     const context = { previousVerseId: 151, previousGoal: 'set-boundary', replyLanguage: 'en' } as const
     expect(await ask({ ...context, text: 'what if he repeats it?' }))
       .toMatchObject({ kind: 'answer', guideId: '151-repeat' })
@@ -71,5 +75,6 @@ describe('Milestone 1 fixtures', () => {
   it('finds a literal line outside the pilot without inventing guidance', async () => {
     expect(await ask({ text: book[598]!.line1, replyLanguage: 'ta' }))
       .toMatchObject({ kind: 'answer', verseId: 599, mode: 'verse', guideId: null })
+    expect(verseById(599)).toEqual(book[598])
   })
 })

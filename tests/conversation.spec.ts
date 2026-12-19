@@ -25,6 +25,18 @@ test('reads by number, saves the final verse and follows a documented source cor
   await expect(page.getByText(verseById(599).line1)).toBeVisible()
 })
 
+test('typed multilingual questions change goals and preserve the original verse', async ({ page }) => {
+  await page.goto('/')
+  await askHome(page, 'I am not angry, just embarrassed')
+  await expect(page.getByRole('heading', { name: 'When a joke hurts' })).toBeVisible()
+  for (const [question, id] of [['கோபத்தை எப்படி அடக்குவது?', 305], ['naan thappa pesiten', 129]] as const) {
+    await page.getByRole('textbox').fill(question)
+    await page.getByRole('button', { name: 'Ask more' }).click()
+    const verse = verseById(id)
+    await expect(page.locator('.verse-quote > span')).toHaveText([verse.line1, verse.line2])
+  }
+})
+
 test('mixed example is editable, clarifies, changes goal and clears session', async ({ page }) => {
   await page.goto('/')
   const draft = page.getByRole('textbox', { name: 'Tell us what happened' })

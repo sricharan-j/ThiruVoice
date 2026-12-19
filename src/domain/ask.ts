@@ -18,8 +18,10 @@ function answer(guide: Guide, replyStyle?: 'tanglish'): Result {
 
 function readVerse(id: number): Result {
   if (!isVerseId(id)) return { kind: 'noMatch', choices: [] }
-  const fixture = pilot[id]
-  if (import.meta.env.DEV && fixture) return answer(guides[fixture])
+  if (import.meta.env.DEV) {
+    const fixture = pilot[id]
+    if (fixture) return answer(guides[fixture])
+  }
   return { kind: 'answer', mode: 'verse', verseId: id, guideId: null }
 }
 
@@ -55,7 +57,8 @@ export async function ask(request: Request): Promise<Result> {
   if (repair.score >= 3 && repair.score >= ranked[0]!.score) return answer(repair.guide)
   if (repeated.score >= 3 && repeated.score >= ranked[0]!.score) return answer(repeated.guide)
   if (previous && /^what if (?:he|she|they) (?:does|do) it again$/.test(question)) return answer(repeated.guide)
-  if (anger.score > 0 && dignity.score > 0 && Math.abs(anger.score - dignity.score) < 5) {
+  // A single situation phrase (+5) can describe the incident without choosing a goal.
+  if (anger.score > 0 && dignity.score > 0 && Math.abs(anger.score - dignity.score) <= 5) {
     return { kind: 'clarify', choices }
   }
   if (ranked[0]!.score > 0) return answer(ranked[0]!.guide)

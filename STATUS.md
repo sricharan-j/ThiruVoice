@@ -14,11 +14,16 @@ in-memory conversation. Saved verse IDs remain until removed separately.
 
 ## Verification
 
-Node 24 local ranking smoke checks passed for the five multilingual examples
-and an unrelated question. `git diff --check` passed. Full npm tests, typecheck,
-build and browser tests remain pending because package installation failed
-with DNS ENOTFOUND for registry.npmjs.org. Run `npm test`, `npm run build` and
-`npm run test:e2e` once dependencies are available.
+On Windows with Node 24, npm ci succeeded. All 31 unit and data tests and
+13 Chromium tests passed, including a typed English → Tamil → Tanglish conversation.
+Build, strict typecheck, book validation, production checks and git diff --check passed.
+
+In ask.ts, a five-point gap now allows clarification when anger and ridicule
+both match. Try “My friend mocked me and I am angry” and choose a goal.
+The production audit caught three pilot IDs in the bundle. Moving the pilot
+lookup inside the development branch removed them. Tests also check negation,
+distinct evidence, changing goals after anger and the original record for 599.
+Matching still depends on known phrases and handles only simple English negation.
 
 ## Previous milestone
 
