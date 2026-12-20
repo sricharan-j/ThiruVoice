@@ -52,7 +52,8 @@ try {
       const verse = book[id - 1]!
       await expect(page.locator('.verse-quote > span')).toHaveText([verse.line1, verse.line2])
       await expect(page.locator('.verse-card a')).toHaveAttribute('href', verse.sourceUrl)
-      await expect(page.getByText('Plain meaning')).toHaveCount(0)
+      await expect(page.locator('.english-meaning, .suggested-reply, .answer-notes section')).toHaveCount(0)
+      await expect(page.getByText(/English meaning is currently unavailable/)).toBeVisible()
     }
     const verse = book[598]!
     await page.getByRole('textbox').fill(verse.line1.split(' ').slice(0, 2).join(' '))

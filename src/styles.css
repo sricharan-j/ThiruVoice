@@ -72,6 +72,11 @@ main.shell { flex: 1; }
 .verse-card { background: var(--ink); color: #fff6e3; border-radius: 10px; padding: clamp(14px, 4vw, 30px); }
 .verse-label { color: var(--gold); }
 .verse-label .overline { color: inherit; }
+.verse-card :focus-visible { outline-color: var(--gold); }
+.english-meaning { margin-block: 14px 18px; padding-bottom: 18px; border-bottom: 1px solid #e7b79269; }
+.english-meaning .overline { color: var(--gold); }
+.english-meaning p { font: 430 clamp(22px, 4vw, 31px)/1.38 var(--serif); margin-top: 7px; overflow-wrap: anywhere; }
+.english-meaning + .verse-quote { font-size: clamp(17px, 3vw, 20px); }
 .verse-quote { font-size: clamp(18px, 3.65vw, 24px); margin-block: 12px 17px; line-height: 1.9; overflow-wrap: anywhere; }
 .verse-quote > span { display: block; }
 .verse-bottom { border-top: 1px solid #e7b79269; padding-top: 4px; color: var(--gold); }
@@ -80,10 +85,9 @@ main.shell { flex: 1; }
 .answer-notes { display: grid; gap: 18px; padding-block: clamp(18px, 4vw, 28px); }
 .answer-notes section + section { border-top: 1px solid var(--rule); padding-top: 14px; }
 .answer-notes p { font-size: 17px; margin-top: 6px; max-width: 65ch; }
-.suggested-reply { background: #f1e8d8; border-left: 2px solid var(--clay); border-radius: 0 6px 6px 0; padding: 16px clamp(13px, 3.5vw, 25px) 9px; }
+.suggested-reply { background: #f1e8d8; border-left: 2px solid var(--clay); border-radius: 0 6px 6px 0; padding: 16px clamp(13px, 3.5vw, 25px) 16px; }
 .suggested-reply blockquote { font: 430 clamp(21px, 3vw, 28px)/1.4 var(--serif); margin-top: 7px; }
 .suggested-reply blockquote:lang(ta):not(:lang(ta-Latn)) { font-family: var(--tamil); line-height: 1.8; }
-.suggested-reply .text-button { color: var(--clay); text-decoration: underline; }
 .follow-ups { margin-top: 25px; }
 .follow-ups h2 { margin-bottom: 7px; }
 .choices { border-bottom: 1px solid var(--rule); }

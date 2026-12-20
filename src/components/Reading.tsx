@@ -52,15 +52,13 @@ interface AnswerProps {
   language: ReplyLanguage
   saved: boolean
   onSave: () => void
-  tanglish: boolean
-  onTanglishChange: (tanglish: boolean) => void
   onChoose: (choice: FollowUp) => void
   pending: boolean
 }
 
-export function Answer({ verse, guide, language, saved, onSave, tanglish, onTanglishChange, onChoose, pending }: AnswerProps) {
+export function Answer({ verse, guide, language, saved, onSave, onChoose, pending }: AnswerProps) {
   const display = guide?.language.includes(language) ? language : 'en'
-  const replyLanguage = tanglish && guide?.nextStep.tanglish ? 'tanglish' : display
+  const meaningLabel = guide?.reviewStatus === 'reviewed' ? 'Reviewed paraphrase' : 'Draft paraphrase'
   const source = guide ? verse.referenceUrl : verse.sourceUrl
   return (
     <>
@@ -71,6 +69,12 @@ export function Answer({ verse, guide, language, saved, onSave, tanglish, onTang
             <Bookmark size={17} fill={saved ? 'currentColor' : 'none'} aria-hidden="true" /> {saved ? 'Saved' : 'Save verse'}
           </button>
         </div>
+        {guide && language === 'en' && (
+          <section className="english-meaning" lang="en">
+            <h2 className="overline">English meaning · {meaningLabel}</h2>
+            <p>{guide.meaning.en}</p>
+          </section>
+        )}
         <blockquote className="verse-quote" lang="ta">
           <span>{verse.line1}</span>
           <span>{verse.line2}</span>
@@ -85,11 +89,13 @@ export function Answer({ verse, guide, language, saved, onSave, tanglish, onTang
       {guide ? (
         <>
           <div className="answer-notes">
-            <section>
-              <h2 className="overline">Plain meaning</h2>
-              {display !== language && <p lang="ta">தமிழ் விளக்கம் இன்னும் மதிப்பாய்வு செய்யப்படவில்லை.</p>}
-              <p lang={display}>{guide.meaning[display]}</p>
-            </section>
+            {language === 'ta' && (
+              <section>
+                <h2 className="overline">{display === 'ta' ? 'Tamil' : 'English'} meaning · {meaningLabel}</h2>
+                {display !== language && <p lang="ta">தமிழ் விளக்கம் இன்னும் மதிப்பாய்வு செய்யப்படவில்லை.</p>}
+                <p lang={display}>{guide.meaning[display]}</p>
+              </section>
+            )}
             <section>
               <h2 className="overline">For your situation</h2>
               <p lang={display}>{guide.application[display]}</p>
@@ -97,10 +103,7 @@ export function Answer({ verse, guide, language, saved, onSave, tanglish, onTang
           </div>
           <section className="suggested-reply">
             <h2 className="overline">{guide.reviewStatus === 'reviewed' ? 'A practical step' : 'A line you could use'}</h2>
-            <blockquote lang={replyLanguage === 'tanglish' ? 'ta-Latn' : display}>“{guide.nextStep[replyLanguage]}”</blockquote>
-            {guide.nextStep.tanglish && <button type="button" className="text-button" aria-pressed={tanglish} onClick={() => onTanglishChange(!tanglish)}>
-              {tanglish ? (display === 'ta' ? 'Show in Tamil' : 'Show in English') : 'Say it in Tanglish'}
-            </button>}
+            <blockquote lang={display}>“{guide.nextStep[display]}”</blockquote>
           </section>
           {guide.followUps.length > 0 && <section className="follow-ups">
             <h2 className="overline">Keep going</h2>
@@ -110,7 +113,7 @@ export function Answer({ verse, guide, language, saved, onSave, tanglish, onTang
       ) : (
         <div className="answer-notes">
           <p><span lang="ta">{verse.bookNameTa}</span> · Chapter {verse.chapterId}</p>
-          <p lang={language}>{language === 'ta' ? 'இந்தக் குறளுக்கான விளக்கம் இன்னும் மதிப்பாய்வு செய்யப்படவில்லை.' : 'Reviewed guidance is unavailable for this Kural.'}</p>
+          <p lang={language}>{language === 'ta' ? 'இந்தக் குறளுக்கான விளக்கம் இன்னும் மதிப்பாய்வு செய்யப்படவில்லை.' : 'An English meaning is currently unavailable for this Kural.'}</p>
         </div>
       )}
     </>

@@ -6,7 +6,7 @@ import { releasedGuide } from '../domain/release'
 
 type Screen =
   | { kind: 'home' | 'saved'; draft: string }
-  | { kind: 'conversation'; draft: string; question: string; result: Exclude<Result, { kind: 'unavailable' }>; tanglish: boolean }
+  | { kind: 'conversation'; draft: string; question: string; result: Exclude<Result, { kind: 'unavailable' }> }
 
 const home: Screen = { kind: 'home', draft: '' }
 
@@ -52,10 +52,6 @@ export function useConversation(replyLanguage: ReplyLanguage) {
     setHistory((current) => [...current.slice(0, -1), update(current.at(-1) ?? home)])
   }
 
-  function setTanglish(tanglish: boolean) {
-    updateScreen((current) => current.kind === 'conversation' ? { ...current, tanglish } : current)
-  }
-
   async function run(request: Request) {
     if (inFlight.current) return
     const lookup = Symbol()
@@ -81,7 +77,6 @@ export function useConversation(replyLanguage: ReplyLanguage) {
       question: request.text,
       draft: '',
       result,
-      tanglish: result.kind === 'answer' && result.mode === 'local' && result.replyStyle === 'tanglish',
     })
   }
 
@@ -106,6 +101,6 @@ export function useConversation(replyLanguage: ReplyLanguage) {
 
   return {
     screen, pending, failed: !!failedRequest, pageId: history.length, canGoBack: history.length > 1,
-    setDraft, setTanglish, clear, back, openSaved, submit, retry,
+    setDraft, clear, back, openSaved, submit, retry,
   }
 }

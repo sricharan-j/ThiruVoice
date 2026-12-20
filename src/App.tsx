@@ -18,7 +18,7 @@ type ReadingPosition = { scroll: number; focus?: string }
 export function App() {
   const [language, setLanguage] = useState<ReplyLanguage>('en')
   const conversation = useConversation(language)
-  const { screen, pending, failed, pageId, canGoBack, setDraft, setTanglish, clear, back, openSaved, submit, retry } = conversation
+  const { screen, pending, failed, pageId, canGoBack, setDraft, clear, back, openSaved, submit, retry } = conversation
   const { ids, storageAvailable, toggle } = useSaved()
   const main = useRef<HTMLElement>(null)
   const previousPage = useRef(pageId)
@@ -128,7 +128,7 @@ export function App() {
                       guide={guide} verse={verseById(answer.verseId)}
                       language={language} saved={ids.includes(answer.verseId)}
                       onSave={() => toggle(answer.verseId)}
-                      tanglish={screen.tanglish} onTanglishChange={setTanglish} onChoose={choose} pending={pending}
+                      onChoose={choose} pending={pending}
                     />
                     {guide && answer.mode === 'local' && (
                       <Personalise key={language} guide={guide} answer={answer} text={screen.question} language={language} />

@@ -57,13 +57,13 @@ test('slow answer announces loading, blocks repeat submission, and stays cleared
   expect(calls).toBe(2)
 })
 
-test('retry keeps the selected follow-up and Back restores reading focus and reply style', async ({ page }) => {
+test('retry keeps the selected follow-up and Back restores reading focus and Tamil reply', async ({ page }) => {
   let calls = 0
   await interceptAsk(page, () => ++calls === 2)
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/')
   await page.getByRole('button', { name: 'Kural 305' }).click()
-  await page.getByRole('button', { name: 'Say it in Tanglish' }).click()
+  await page.getByLabel('Explanation language').selectOption('ta')
   const draft = page.getByRole('textbox', { name: 'Ask another question' })
   await draft.fill('Leave this draft here')
   const choice = page.getByRole('button', { name: 'I already said something hurtful.' })
@@ -78,7 +78,7 @@ test('retry keeps the selected follow-up and Back restores reading focus and rep
   await expect(choice).toBeFocused()
   await expect(choice).toBeInViewport()
   await expect(draft).toHaveValue('Leave this draft here')
-  await expect(page.getByText(guides['305-pause'].nextStep.tanglish, { exact: false })).toBeVisible()
+  await expect(page.getByText(guides['305-pause'].nextStep.ta, { exact: false })).toBeVisible()
 })
 
 test('Tamil composition never submits on Enter and committed text can submit by keyboard', async ({ page }) => {
@@ -127,4 +127,23 @@ test('long Tamil input and reading controls fit at 320 CSS pixels with reduced m
   await followUp.press('Tab')
   await expect(page.getByRole('button', { name: 'Ask more' })).toBeFocused()
   await expect(page.getByRole('button', { name: 'Ask more' })).toBeInViewport()
+})
+
+test('bilingual readings fit phone, tablet and desktop widths', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('button', { name: 'Kural 305' }).click()
+  for (const [width, height] of [[320, 568], [360, 800], [390, 844], [768, 1024], [1440, 900]] as const) {
+    await page.setViewportSize({ width, height })
+    for (const language of ['en', 'ta'] as const) {
+      await page.getByLabel('Explanation language').selectOption(language)
+      await expect(page.getByText(guides['305-pause'].meaning[language])).toBeVisible()
+      await page.evaluate(() => document.fonts.ready)
+      expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
+      await expect(page.locator('.verse-save')).toBeVisible()
+      await expect(page.locator('.verse-quote > span')).toHaveCount(2)
+      expect(await page.locator('.verse-card, .choice, .suggested-reply').evaluateAll(
+        nodes => nodes.every(node => node.scrollWidth <= node.clientWidth),
+      )).toBe(true)
+    }
+  }
 })

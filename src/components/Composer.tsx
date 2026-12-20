@@ -45,7 +45,7 @@ export function Composer({ draft, onChange, onSubmit, pending, followUp, inputRe
       <div className="composer-controls">
         <span className="input-languages">
           <LockKeyhole size={followUp ? 14 : 18} aria-hidden="true" />
-          {followUp ? <>English · <span lang="ta">தமிழ்</span> · Tanglish</> : 'Private'}
+          {followUp ? <>English · <span lang="ta">தமிழ்</span></> : 'Private'}
         </span>
         <button type="submit" className="button-primary" data-return-focus="submit" disabled={pending || !draft.trim()}>
           {pending ? 'Looking up…' : followUp ? 'Ask more' : 'Find a Kural'}
