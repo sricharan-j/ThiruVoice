@@ -5,13 +5,23 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host localhost",
+    "dev:worker": "wrangler dev --local --ip 127.0.0.1 --port 8787 --log-level error",
+    "test:worker": "playwright test --config worker/playwright.config.ts",
     "typecheck": "tsc --noEmit",
     "data:import": "tsx scripts/import.ts",
     "data:check": "tsx scripts/check.ts",
+    "release:prepare": "tsx scripts/prepare-release.ts",
+    "review": "tsx scripts/review.ts",
+    "test:release": "tsx scripts/test-release.ts",
+    "trial:timing": "tsx scripts/time-generation.ts",
+    "trial:plan": "tsx scripts/trial-plan.ts",
     "build": "npm run typecheck && npm run data:check && vite build",
-    "test": "vitest run src scripts",
+    "test": "vitest run src scripts worker --exclude worker/smoke.spec.ts",
     "test:e2e": "playwright test",
-    "test:production": "tsx scripts/production.ts"
+    "test:production": "tsx scripts/production.ts",
+    "lab:setup": "npm install --prefix .cache/kural-lab --no-save --no-package-lock --ignore-scripts @huggingface/tokenizers@0.2.0 onnxruntime-web@1.31.1 && tsx lab/model.ts --download",
+    "lab:compare": "tsx lab/compare.ts",
+    "lab:keyword": "tsx lab/compare.ts --keyword"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.1",
@@ -33,6 +43,7 @@
     "typescript": "^7.1.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2",
+    "wrangler": "^4.176.0",
     "zod": "^4.6.7"
   }
 }

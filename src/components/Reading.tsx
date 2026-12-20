@@ -59,7 +59,8 @@ interface AnswerProps {
 }
 
 export function Answer({ verse, guide, language, saved, onSave, tanglish, onTanglishChange, onChoose, pending }: AnswerProps) {
-  const replyLanguage = tanglish ? 'tanglish' : language
+  const display = guide?.language.includes(language) ? language : 'en'
+  const replyLanguage = tanglish && guide?.nextStep.tanglish ? 'tanglish' : display
   const source = guide ? verse.referenceUrl : verse.sourceUrl
   return (
     <>
@@ -86,24 +87,25 @@ export function Answer({ verse, guide, language, saved, onSave, tanglish, onTang
           <div className="answer-notes">
             <section>
               <h2 className="overline">Plain meaning</h2>
-              <p lang={language}>{guide.meaning[language]}</p>
+              {display !== language && <p lang="ta">தமிழ் விளக்கம் இன்னும் மதிப்பாய்வு செய்யப்படவில்லை.</p>}
+              <p lang={display}>{guide.meaning[display]}</p>
             </section>
             <section>
               <h2 className="overline">For your situation</h2>
-              <p lang={language}>{guide.application[language]}</p>
+              <p lang={display}>{guide.application[display]}</p>
             </section>
           </div>
           <section className="suggested-reply">
-            <h2 className="overline">A line you could use</h2>
-            <blockquote lang={tanglish ? 'ta-Latn' : language}>“{guide.nextStep[replyLanguage]}”</blockquote>
-            <button type="button" className="text-button" aria-pressed={tanglish} onClick={() => onTanglishChange(!tanglish)}>
-              {tanglish ? (language === 'ta' ? 'Show in Tamil' : 'Show in English') : 'Say it in Tanglish'}
-            </button>
+            <h2 className="overline">{guide.reviewStatus === 'reviewed' ? 'A practical step' : 'A line you could use'}</h2>
+            <blockquote lang={replyLanguage === 'tanglish' ? 'ta-Latn' : display}>“{guide.nextStep[replyLanguage]}”</blockquote>
+            {guide.nextStep.tanglish && <button type="button" className="text-button" aria-pressed={tanglish} onClick={() => onTanglishChange(!tanglish)}>
+              {tanglish ? (display === 'ta' ? 'Show in Tamil' : 'Show in English') : 'Say it in Tanglish'}
+            </button>}
           </section>
-          <section className="follow-ups">
+          {guide.followUps.length > 0 && <section className="follow-ups">
             <h2 className="overline">Keep going</h2>
             <ChoiceList choices={guide.followUps} onChoose={onChoose} pending={pending} />
-          </section>
+          </section>}
         </>
       ) : (
         <div className="answer-notes">

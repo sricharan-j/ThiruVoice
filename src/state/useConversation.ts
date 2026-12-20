@@ -2,6 +2,7 @@ import { useRef, useState } from 'react'
 import { ask } from '../domain/ask'
 import type { ActionId, ReplyLanguage, Request, Result } from '../domain/contracts'
 import { guides } from '../domain/guides'
+import { releasedGuide } from '../domain/release'
 
 type Screen =
   | { kind: 'home' | 'saved'; draft: string }
@@ -80,7 +81,7 @@ export function useConversation(replyLanguage: ReplyLanguage) {
       question: request.text,
       draft: '',
       result,
-      tanglish: result.kind === 'answer' && result.mode === 'fixture' && result.replyStyle === 'tanglish',
+      tanglish: result.kind === 'answer' && result.mode === 'local' && result.replyStyle === 'tanglish',
     })
   }
 
@@ -88,13 +89,14 @@ export function useConversation(replyLanguage: ReplyLanguage) {
     const question = text.trim()
     if (!question && !selectedAction) return
     const previous = screen.kind === 'conversation' && screen.result.kind === 'answer' ? screen.result : undefined
-    const prior = import.meta.env.DEV && previous?.guideId ? guides[previous.guideId] : undefined
+    const prior = previous?.guideId ? (import.meta.env.DEV ? guides[previous.guideId] : releasedGuide(previous.guideId)) : undefined
     void run({
       text: question,
       replyLanguage,
       selectedAction,
       previousVerseId: previous?.verseId,
-      previousGoal: prior?.goal,
+      previousGoal: previous?.mode === 'verse' ? previous.goal : prior?.goal,
+      seen: previous?.seen,
     })
   }
 

@@ -4,6 +4,7 @@ import { themes, validateDrafts } from './guidance'
 import { differences, verifyReferences } from './reference'
 import raw from '../data/verses.json'
 import guidance from '../data/guides/drafts.json'
+import { verifyRelease } from './editorial'
 
 const book = validateBook(raw)
 verifyReferences(book)
@@ -22,4 +23,4 @@ for (const theme of themes) {
   const rows = guides.filter((guide) => guide.theme === theme)
   console.log(theme, rows.length, 'unreviewed guides for', rows.map((item) => item.verseId).join(', '))
 }
-console.log(guides.length, 'drafts, 0 approved recommendations')
+console.log(guides.length, 'drafts,', (await verifyRelease()).entries.length, 'approved recommendations')

@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "thiruvoice",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": { "PERSONALISATION_PROVIDER": "off", "GENERATION_MODEL": "off" },
+  "ratelimits": [{
+    "name": "ASK_LIMIT",
+    "namespace_id": "5101",
+    "simple": { "limit": 10, "period": 60 }
+  }],
+  "observability": { "enabled": false }
+}

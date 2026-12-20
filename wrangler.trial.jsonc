@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "thiruvoice-fictional-trial",
+  "main": "worker/trial.ts",
+  "compatibility_date": "2026-06-01",
+  "observability": { "enabled": false },
+  "ratelimits": [{
+    "name": "ASK_LIMIT",
+    "namespace_id": "5102",
+    "simple": { "limit": 10, "period": 60 }
+  }]
+}

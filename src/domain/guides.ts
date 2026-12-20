@@ -29,9 +29,10 @@ export const choices = [
   { id: 'make-amends', label: 'I already said something hurtful.' },
 ] as const satisfies readonly FollowUp[]
 
-export const guides: Readonly<Record<GuideId, Guide>> = /* @__PURE__ */ createGuides()
+type Pilot = Record<'305-pause' | '151-dignity' | '129-repair' | '151-repeat', Guide> & Record<GuideId, Guide>
+export const guides: Readonly<Pilot> = /* @__PURE__ */ createGuides()
 
-function createGuides(): Record<GuideId, Guide> {
+function createGuides(): Pilot {
   return {
     '305-pause': {
       ...shared,
@@ -63,7 +64,7 @@ function createGuides(): Record<GuideId, Guide> {
       goal: 'set-boundary',
       title: 'When a joke hurts',
       examples: ['A friend made fun of me in front of everyone.', 'I want to respond without losing my dignity.'],
-      aliases: ['made fun', 'joke', 'jokes', 'insult', 'insulted', 'teased', 'mocked', 'hurt me', 'embarrassed', 'weak', 'dignity', 'kalaichan', 'kindal', 'கிண்டல்', 'அவமானம்'],
+      aliases: ['made fun', 'hurtful joke', 'joke about me', 'insult', 'insulted', 'teased', 'mocked', 'hurt me', 'embarrassed', 'dignity', 'kalaichan', 'kindal', 'கிண்டல்', 'அவமானம்'],
       meaning: meanings.patience,
       application: {
         en: 'Say what crossed a line and ask for one specific change. If you feel comfortable talking privately, that can give both of you room to listen.',
@@ -109,7 +110,7 @@ function createGuides(): Record<GuideId, Guide> {
       goal: 'repeated-ridicule',
       title: 'When it keeps happening',
       examples: ['What if they keep doing it?'],
-      aliases: ['keeps doing it', 'keep doing it', 'keeps teasing', 'keeps mocking', 'keeps making fun of me', 'repeats it'],
+      aliases: ['keeps teasing', 'keeps mocking', 'keeps making fun of me'],
       meaning: meanings.patience,
       application: {
         en: 'Restate your boundary once, then step away. If it keeps happening, tell someone you trust and ask them to help.',

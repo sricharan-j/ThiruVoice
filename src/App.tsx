@@ -2,11 +2,13 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Bookmark, ChevronDown, Globe, LockKeyhole } from 'lucide-react'
 import { SevenStrokes } from './components/Brand'
 import { Composer } from './components/Composer'
+import { Personalise } from './components/Personalise'
 import { Home } from './components/Home'
 import { Answer, ChoiceList, ReadingFrame } from './components/Reading'
 import { Saved } from './components/Saved'
 import type { ActionId, FollowUp, ReplyLanguage } from './domain/contracts'
 import { guides } from './domain/guides'
+import { published, releasedGuide } from './domain/release'
 import { verseById } from './domain/verses'
 import { useConversation } from './state/useConversation'
 import { useSaved } from './state/useSaved'
@@ -61,7 +63,7 @@ export function App() {
   }
 
   const answer = screen.kind === 'conversation' && screen.result.kind === 'answer' ? screen.result : undefined
-  const guide = import.meta.env.DEV && answer?.guideId ? guides[answer.guideId] : undefined
+  const guide = answer?.guideId ? (import.meta.env.DEV ? guides[answer.guideId] : releasedGuide(answer.guideId)) : undefined
   const title = screen.kind === 'saved' ? 'Saved Kurals' : answer ? guide?.title ?? `Kural ${answer.verseId}`
     : screen.kind === 'conversation' && screen.result.kind === 'clarify' ? 'What would help right now?'
       : 'I couldn’t match that yet.'
@@ -121,19 +123,24 @@ export function App() {
             {screen.kind === 'conversation' && (
               <>
                 {answer ? (
-                  <Answer
-                    guide={guide} verse={verseById(answer.verseId)}
-                    language={language} saved={ids.includes(answer.verseId)}
-                    onSave={() => toggle(answer.verseId)}
-                    tanglish={screen.tanglish} onTanglishChange={setTanglish} onChoose={choose} pending={pending}
-                  />
+                  <>
+                    <Answer
+                      guide={guide} verse={verseById(answer.verseId)}
+                      language={language} saved={ids.includes(answer.verseId)}
+                      onSave={() => toggle(answer.verseId)}
+                      tanglish={screen.tanglish} onTanglishChange={setTanglish} onChoose={choose} pending={pending}
+                    />
+                    {guide && answer.mode === 'local' && (
+                      <Personalise key={language} guide={guide} answer={answer} text={screen.question} language={language} />
+                    )}
+                  </>
                 ) : (
                   <>
                     <p className="reading-intro">
                       {screen.result.kind === 'clarify'
-                        ? 'Being laughed at can sting. Choose the part you want to deal with first.'
-                        : import.meta.env.DEV
-                          ? 'This pilot covers cooling down, responding to an insult and making amends. Try one of these or enter a Kural number from 1 to 1,330.'
+                        ? 'Choose the part you want to deal with first.'
+                        : import.meta.env.DEV || published.length > 0
+                          ? 'Try one of these, describe the situation another way or enter a Kural number from 1 to 1,330.'
                           : 'Situation guidance is awaiting review. Enter a Kural number from 1 to 1,330 to read the original Tamil.'}
                     </p>
                     {'choices' in screen.result && <ChoiceList choices={screen.result.choices} onChoose={choose} pending={pending} />}
@@ -149,7 +156,7 @@ export function App() {
       </main>
       <footer className="site-footer shell">
         <span className="footer-edition">ThiruVoice <span aria-hidden="true">/</span> 1,330 Kurals · {import.meta.env.DEV ? 'Draft guidance' : 'Tamil text'}</span>
-        <span className="footer-privacy"><LockKeyhole size={14} aria-hidden="true" /> Questions stay in this tab.</span>
+        <span className="footer-privacy"><LockKeyhole size={14} aria-hidden="true" /> Questions stay in this tab unless you opt in.</span>
       </footer>
     </div>
   )

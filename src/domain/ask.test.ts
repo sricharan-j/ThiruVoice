@@ -3,6 +3,8 @@ import book from '../../data/verses.json'
 import { ask } from './ask'
 import { examples, guides } from './guides'
 import { verseById } from './verses'
+import { alternative, rank } from './search'
+import { topics } from './catalog'
 
 beforeAll(() => vi.stubGlobal('fetch', async () => Response.json(book)))
 afterAll(() => vi.unstubAllGlobals())
@@ -17,7 +19,7 @@ it('resolves every canonical ID through ask without assigning invented guidance'
   expect(() => verseById(1331)).toThrow(RangeError)
 })
 
-describe('Milestone 1 fixtures', () => {
+describe('Local search', () => {
   it.each([
     ['குறள் 129', 129],
     ['Kural #151', 151],
@@ -28,8 +30,10 @@ describe('Milestone 1 fixtures', () => {
     ['I am not angry, just embarrassed.', 151],
     ['I’m about to send something harsh.', 305],
     ['naan thappa pesiten', 129],
+    ['avan enna kalaichan', 151],
+    ['கோபத்தை எப்படி அடக்குவது?', 305],
   ])('matches %s', async (text, verseId) => {
-    expect(await ask({ text, replyLanguage: 'en' })).toMatchObject({ kind: 'answer', verseId, mode: 'fixture' })
+    expect(await ask({ text, replyLanguage: 'en' })).toMatchObject({ kind: 'answer', verseId, mode: 'local' })
   })
 
   it('asks about mixed goals and leaves unrelated or unsupported IDs unresolved', async () => {
@@ -59,4 +63,35 @@ describe('Milestone 1 fixtures', () => {
       replyLanguage: 'ta',
     })).toMatchObject({ kind: 'answer', guideId: '151-repeat', replyStyle: 'tanglish' })
   })
+})
+
+it('looks up original Tamil across the entire book including decomposed and cross-line excerpts', async () => {
+  for (const verse of book) {
+    const text = (verse.line1 + '\n' + verse.line2).normalize('NFD')
+    expect(await ask({ text, replyLanguage: 'ta' })).toMatchObject({ kind: 'answer', verseId: verse.id })
+    expect(verseById(verse.id)).toEqual(verse)
+  }
+  for (const text of ['பரியது, கூர்ங்கோட்டது', 'யானை\n வெரூஉம்']) {
+    expect(await ask({ text, replyLanguage: 'ta' })).toMatchObject({ verseId: 599 })
+  }
+})
+
+it('counts distinct, nonoverlapping signals and ignores incidental substrings', () => {
+  expect(rank('KOBAM kovama கோபம்')[0]?.score).toBe(1)
+  expect(rank('naan thappa pesiten')[0]?.score).toBe(5)
+  expect(rank('stay calm')[0]?.score).toBe(3)
+  expect(rank('my wifi signal is weak')).toEqual([])
+  expect(rank('angerless coworker')).toEqual([])
+})
+
+it('only carries context for real follow-ups and respects new goals', async () => {
+  const prior = { replyLanguage: 'en', previousVerseId: 151, previousGoal: 'set-boundary' } as const
+  const text = 'what if he repeats it?'
+  expect(await ask({ ...prior, text })).toMatchObject({ guideId: '151-repeat' })
+  expect(await ask({ text, replyLanguage: 'en' })).toMatchObject({ kind: 'noMatch' })
+  expect(await ask({ ...prior, text: 'now what?' })).toMatchObject({ guideId: '151-dignity' })
+  expect(await ask({ ...prior, text: 'I was mocked but need to cool down' })).toMatchObject({ verseId: 305 })
+  expect(await ask({ ...prior, text: 'Who won the race?' })).toMatchObject({ kind: 'noMatch' })
+  expect(await ask({ ...prior, text: 'another kural' })).toMatchObject({ verseId: 156, guideId: null })
+  expect(alternative(topics[0]!, [], topics)).toBeUndefined()
 })

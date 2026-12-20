@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThiruVoice · Editorial review</title>
+<style>
+body{margin:0;background:#faf7ef;color:#173c32;font:16px/1.65 system-ui}main{max-width:760px;margin:auto;padding:24px}header{font-weight:700;color:#963b24}select,textarea,button{font:inherit;padding:10px;border:1px solid #796e5f;border-radius:6px;background:white;color:inherit}select,textarea{display:block;width:100%;box-sizing:border-box}h1{font:2rem Georgia}h2{font-size:1.12rem;margin-bottom:4px}p{margin:4px 0 16px}article{border-block:1px solid #ccc6b7;margin:24px 0;padding:18px 0}blockquote{margin:8px 0;font:1.18rem/2 Georgia,serif}a{color:#963b24}button{background:#173c32;color:white;cursor:pointer}button:disabled{opacity:.5}fieldset{border:0;padding:0;margin:0}label{display:block;margin:12px 0}small{overflow-wrap:anywhere}input{width:18px;height:18px}
+</style>
+<main>
+<header>ThiruVoice · Local editorial review</header>
+<h1>Review a guide</h1>
+<p id="identity"></p>
+<label>Guide<select id="pick"></select></label>
+<article id="content"></article>
+<p>Check the source, interpretation, naturalness across languages, practical safety and both follow-up destinations. Reject harmful advice. Request corrections for wording or missing context.</p>
+<p id="availability"></p>
+<form><fieldset>
+<label>Decision<select id="decision" required><option value="">Choose a decision</option><option value="approve">Approve this revision</option><option value="reject">Reject</option><option value="correct">Suggest a correction</option></select></label>
+<label>Reason or proposed correction<textarea required maxlength="1500" rows="4" id="reason"></textarea></label>
+<label><input id="independent" type="checkbox" required> I am a fluent Tamil reader. I did not write this guide and reviewed this revision independently.</label>
+<button>Record decision</button>
+</fieldset></form>
+<p role="status" id="status"></p>
+</main>
+<script type="module" src="/review.js"></script>
+</html>

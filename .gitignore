@@ -20,6 +20,9 @@ test-results/
 !.dev.vars.example
 .npmrc
 .wrangler/
+.wrangler-logs/
+wrangler.trial.local.jsonc
+worker-configuration.d.ts
 *.pem
 *.key
 *.p12

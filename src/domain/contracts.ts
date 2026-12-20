@@ -1,8 +1,8 @@
 export type ReplyLanguage = 'en' | 'ta'
 export type VerseId = number
-export type Goal = 'cool-down' | 'set-boundary' | 'make-amends' | 'repeated-ridicule'
+export type Goal = 'cool-down' | 'set-boundary' | 'make-amends' | 'repeated-ridicule' | `topic-${string}`
 export type ActionId = Goal | `read-${VerseId}`
-export type GuideId = '305-pause' | '151-dignity' | '129-repair' | '151-repeat'
+export type GuideId = string
 
 export interface Verse {
   id: VerseId
@@ -34,28 +34,38 @@ export interface Guide {
   meaning: Bilingual
   application: Bilingual
   nextStep: Bilingual & { tanglish: string }
-  followUps: readonly [FollowUp, FollowUp]
+  followUps: readonly FollowUp[]
   language: readonly ReplyLanguage[]
   reviewStatus: 'unreviewed' | 'reviewed'
 }
 
 export interface Request {
+  online?: {
+    explain?: true
+    consent: true
+    signal: AbortSignal
+    answer: Extract<Result, { mode: 'local' }>
+    goal: Goal
+  }
   text: string
   replyLanguage: ReplyLanguage
   previousVerseId?: VerseId
   previousGoal?: Goal
+  seen?: readonly VerseId[]
   selectedAction?: ActionId
 }
 
 export type Result =
-  | { kind: 'answer'; mode: 'verse'; verseId: VerseId; guideId: null }
+  | { kind: 'answer'; mode: 'verse'; verseId: VerseId; guideId: null; goal?: Goal; seen?: readonly VerseId[] }
   | {
       kind: 'answer'
       verseId: VerseId
       guideId: GuideId
-      mode: 'fixture'
+      mode: 'local'
+      seen?: readonly VerseId[]
       replyStyle?: 'tanglish'
-      generatedApplication?: string
+      personalisation?: string
+      generated?: import('./generated').Generated
     }
   | { kind: 'clarify'; choices: readonly FollowUp[] }
   | { kind: 'noMatch'; choices: readonly FollowUp[] }

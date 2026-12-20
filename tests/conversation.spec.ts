@@ -7,6 +7,29 @@ async function askHome(page: Page, question: string) {
   await page.getByRole('button', { name: 'Find a Kural' }).click()
 }
 
+test('a private mixed-language thread stays in memory and clearing drops its context', async ({ page }) => {
+  const marker = 'fictional-marker-4571'
+  const leaks: boolean[] = []
+  page.on('request', (request) => {
+    if ((request.url() + request.postData()).includes(marker)) leaks.push(true)
+  })
+  page.on('console', (entry) => { if (entry.text().includes(marker)) leaks.push(true) })
+  await page.goto('/')
+  await askHome(page, marker + ' purpose of life?')
+  await expect(page.getByRole('heading', { name: 'Kural 80' })).toBeVisible()
+  await page.getByRole('textbox').fill('வேறு குறள்')
+  await page.getByRole('button', { name: 'Ask more' }).click()
+  await expect(page.getByRole('heading', { name: 'Kural 231' })).toBeVisible()
+  await page.getByRole('button', { name: 'Back', exact: true }).click()
+  await expect(page.getByRole('heading', { name: 'Kural 80' })).toBeVisible()
+  await page.getByRole('button', { name: 'Clear session' }).click()
+  await askHome(page, 'innoru kural')
+  await expect(page.getByRole('heading', { name: 'I couldn’t match that yet.' })).toBeVisible()
+  expect(await page.evaluate(() => [localStorage.length, sessionStorage.length])).toEqual([0, 0])
+  await expect(page).toHaveURL('http://localhost:5173/')
+  expect(leaks).toEqual([])
+})
+
 test('reads by number, saves the final verse and follows a documented source correction', async ({ page }) => {
   await page.goto('/')
   await askHome(page, 'குறள் 1330')
