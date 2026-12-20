@@ -9,6 +9,18 @@
 
 - All 14 Chromium scenarios passed after refreshing Vite's dependency cache. The earlier online mock failure was a local 504 for stale optimized Zod. No application or test changes were needed. Automatic review blocked cleanup of the temporary clean-install directory under .cache.
 
+## Reading experience · 20 December 2026
+
+English mode shows a single labeled paraphrase above the original when a guide exists.
+Tamil mode leads with the couplet and uses available Tamil guidance. English-only
+guides retain the Tamil availability notice. Tanglish input still works. Output
+controls offer English and Tamil. The release remains empty and production AI is off.
+
+- UI changes cover `src/App.tsx`, `src/components/Reading.tsx`, `src/components/Composer.tsx`, `src/state/useConversation.ts` and `src/styles.css`.
+- Updated `tests/conversation.spec.ts`, `tests/reading-experience.spec.ts` and `scripts/production.ts`. Passed 96 unit tests, 16 Chromium scenarios, strict types, data checks, build, production checks, synthetic release, offline trial plan and simulated timing.
+- Windows Application Control blocked workerd.exe before the two local Worker smoke tests ran. Checked five viewport sizes and simulated 200% reflow. Physical phones and native keyboard behavior remain unverified.
+- Run `npm.cmd run dev` and ask “avan enna kalaichan”. Save the result, type a follow-up, switch to தமிழ் and back, then try 599 for a verse without guidance.
+
 ## Earlier editorial work · Milestone 5C
 
 **Local implementation and checks complete.** The current editorial release is empty. All 24 drafts remain unreviewed. No real author assignments, reviewer accounts or decisions were fabricated. No live AI requests, deployment, paid activation or GitHub push.
