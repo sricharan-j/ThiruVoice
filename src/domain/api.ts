@@ -1,6 +1,9 @@
 import { z } from 'zod'
 import { generated } from './generated'
 
+// Give the browser a second to receive a Worker fallback before it aborts.
+export const askTimeoutMs = { suggestion: 2000, explanation: 8000, transport: 1000 } as const
+
 const identifier = z.string().max(80).regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/)
 export const askBody = z.strictObject({
   text: z.string().max(500).trim().min(1),

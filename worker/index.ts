@@ -1,4 +1,4 @@
-import { askBody, health, selection, type AskResponse } from '../src/domain/api'
+import { askBody, askTimeoutMs, health, selection, type AskResponse } from '../src/domain/api'
 import { approved, release, type Approval } from '../src/domain/release'
 import { mock, type Provider } from './provider'
 import { explain, workersAI, type Binding } from './generation'
@@ -43,7 +43,7 @@ async function read(request: Request, signal: AbortSignal) {
   }
 }
 
-export function createWorker(catalog: readonly Approval[], provider: Provider, timeoutMs = 2000) {
+export function createWorker(catalog: readonly Approval[], provider: Provider, timeoutMs?: number) {
   return {
     async fetch(request: Request, env: Env): Promise<Response> {
       const url = new URL(request.url)
@@ -66,7 +66,9 @@ export function createWorker(catalog: readonly Approval[], provider: Provider, t
       const controller = new AbortController()
       const signal = controller.signal
       const abort = () => controller.abort()
-      const timer = setTimeout(abort, timeoutMs)
+      const revision = request.headers.get('X-Explain-Revision')
+      const deadlineMs = revision ? askTimeoutMs.explanation : askTimeoutMs.suggestion
+      const timer = setTimeout(abort, timeoutMs ?? deadlineMs)
       request.signal.addEventListener('abort', abort, { once: true })
       const deadline = new Promise<Response>((resolve) => {
         signal.addEventListener('abort', () => resolve(reply({ kind: 'local', reason: 'timeout' }, 504)), { once: true })
@@ -83,7 +85,6 @@ export function createWorker(catalog: readonly Approval[], provider: Provider, t
         if (!input) return reply({ kind: 'error', code: 'invalid' }, 400)
         const guide = approved(catalog, input.guideId, input.goal)
         if (!guide) return reply({ kind: 'error', code: 'guide' }, 422)
-        const revision = request.headers.get('X-Explain-Revision')
         if (revision !== null) {
           if (!revision || guide.context?.revision !== revision) return reply({ kind: 'error', code: 'guide' }, 422)
           const model = env.GENERATION_MODEL

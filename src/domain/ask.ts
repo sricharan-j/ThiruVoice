@@ -2,8 +2,11 @@ import type { Result, Request } from './contracts'
 import { lookup } from './lookup'
 import { isVerseId, loadBook } from './verses'
 
+export const localPrototype = import.meta.env.DEV && import.meta.env.MODE === 'prototype'
+
 export async function ask(request: Request): Promise<Result> {
   if (request.online) {
+    if (localPrototype) return request.online.answer
     try {
       const { personalise } = await import('./personalise')
       return await personalise(request, request.online)

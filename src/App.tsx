@@ -3,6 +3,7 @@ import { Bookmark, ChevronDown, Globe, LockKeyhole } from 'lucide-react'
 import { SevenStrokes } from './components/Brand'
 import { Composer } from './components/Composer'
 import { Personalise } from './components/Personalise'
+import { localPrototype } from './domain/ask'
 import { Home } from './components/Home'
 import { Answer, ChoiceList, ReadingFrame } from './components/Reading'
 import { Saved } from './components/Saved'
@@ -106,6 +107,11 @@ export function App() {
           </button>
         </nav>
       </header>
+      {localPrototype && (
+        <p className="shell py-2 text-center text-sm">
+          <strong>Local prototype</strong> · Draft guidance matched on this device · No live AI
+        </p>
+      )}
       <div role="status" aria-label="Lookup status" className="sr-only">
         {pending ? 'Looking up a Kural…' : failed ? 'That lookup didn’t finish.' : ''}
       </div>
@@ -130,7 +136,7 @@ export function App() {
                       onSave={() => toggle(answer.verseId)}
                       onChoose={choose} pending={pending}
                     />
-                    {guide && answer.mode === 'local' && (
+                    {!localPrototype && guide && answer.mode === 'local' && (
                       <Personalise key={language} guide={guide} answer={answer} text={screen.question} language={language} />
                     )}
                   </>
@@ -139,11 +145,14 @@ export function App() {
                     <p className="reading-intro">
                       {screen.result.kind === 'clarify'
                         ? 'Choose the part you want to deal with first.'
+                        : localPrototype
+                          ? 'I don’t have a reliable local match for that yet. Try describing what happened in more detail or enter a Kural number from 1 to 1,330.'
                         : import.meta.env.DEV || published.length > 0
                           ? 'Try one of these, describe the situation another way or enter a Kural number from 1 to 1,330.'
                           : 'Situation guidance is awaiting review. Enter a Kural number from 1 to 1,330 to read the original Tamil.'}
                     </p>
-                    {'choices' in screen.result && <ChoiceList choices={screen.result.choices} onChoose={choose} pending={pending} />}
+                    {'choices' in screen.result && (!localPrototype || screen.result.kind === 'clarify') &&
+                      <ChoiceList choices={screen.result.choices} onChoose={choose} pending={pending} />}
                   </>
                 )}
                 <Composer draft={screen.draft} onChange={setDraft} onSubmit={startLookup} followUp pending={pending} />

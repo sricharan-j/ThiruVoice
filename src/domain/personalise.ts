@@ -1,4 +1,4 @@
-import { askBody, askResponse } from './api'
+import { askBody, askResponse, askTimeoutMs } from './api'
 import type { Request, Result } from './contracts'
 import { approved, release } from './release'
 import { grounded } from './generated'
@@ -17,7 +17,8 @@ export async function personalise(request: Request, online: NonNullable<Request[
   const controller = new AbortController()
   const abort = () => controller.abort()
   signal.addEventListener('abort', abort, { once: true })
-  const timer = setTimeout(abort, 3000)
+  const deadlineMs = online.explain ? askTimeoutMs.explanation : askTimeoutMs.suggestion
+  const timer = setTimeout(abort, deadlineMs + askTimeoutMs.transport)
   try {
     const headers = new Headers({ 'Content-Type': 'application/json' })
     if (online.explain && context) headers.set('X-Explain-Revision', context.revision)

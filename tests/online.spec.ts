@@ -25,6 +25,7 @@ test('online selection is one-shot, leaves the local reading visible and recover
   await page.route('**/src/domain/ask.ts', (route) => route.fulfill({
     contentType: 'application/javascript',
     body: `import { ask as original } from '/src/domain/ask.ts?original'
+      export { localPrototype } from '/src/domain/ask.ts?original'
       import { loadBook } from '/src/domain/verses.ts'
       export async function ask(input) {
         if (input.online) return original(input)

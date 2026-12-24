@@ -7,6 +7,7 @@ import { fixture, cases } from '../worker/trial'
 const origin = 'http://127.0.0.1'
 const delays = [100, 1000, 1800, 2300, 4500, 7500, 9000]
 const content = JSON.stringify({
+  intent: 'relevant_situation', evidence: 'I am angry',
   explanation: 'A pause lets you think.', advice: 'Put the phone down briefly.', followUp: 'What would help?',
 })
 async function probe(deadline: number, delay: number) {

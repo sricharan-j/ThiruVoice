@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { setTimeout as wait } from 'node:timers/promises'
 import { once } from 'node:events'
 import { chromium, expect } from '@playwright/test'
 import { build, preview } from 'vite'
@@ -10,7 +11,7 @@ import { createWorker } from '../worker/index'
 import { mock } from '../worker/provider'
 import book from '../data/verses.json'
 
-const browser = await chromium.launch()
+const browser = await chromium.launch({ channel: process.env.TEST_BROWSER_CHANNEL || undefined })
 try {
   const page = await browser.newPage()
   const state: Awaited<ReturnType<typeof editorialState>> = { queue: synthetic, votes: [] }
@@ -49,9 +50,14 @@ try {
       const req = route.request()
       const result = await service.fetch(new Request(req.url(), { method: 'POST', headers: req.headers(), body: req.postData() }), {
         ASK_LIMIT: { limit: async () => ({ success: true }) }, PERSONALISATION_PROVIDER: 'mock',
-        GENERATION_MODEL: 'gemma', AI: { run: async () => ({ choices: [{ finish_reason: 'stop',
-          message: { content: JSON.stringify({ explanation: 'A pause gives you time to think.',
-            advice: 'Set the phone aside briefly.', followUp: 'What matters most here?' }) } }] }) },
+        GENERATION_MODEL: 'gemma', AI: { run: async (_, __, { signal }) => {
+          // Replay the observed latency without calling Workers AI.
+          await wait(3550, undefined, { signal })
+          return { choices: [{ finish_reason: 'stop',
+          message: { content: JSON.stringify({ intent: 'relevant_situation', evidence: 'fictional pause',
+            explanation: 'A pause gives you time to think.',
+            advice: 'Set the phone aside briefly.', followUp: 'What matters most here?' }) } }] }
+        } },
       })
       await route.fulfill({ status: result.status, contentType: 'application/json', body: await result.text() })
     })
@@ -64,7 +70,7 @@ try {
     await page.getByText('Personalise online').click()
     await expect(page.getByText(/Suggested next step/)).toBeVisible()
     await page.getByText('Ask AI for an explanation').click()
-    await expect(page.getByText('A pause gives you time to think.')).toBeVisible()
+    await expect(page.getByText('A pause gives you time to think.')).toBeVisible({ timeout: 10000 })
     await expect(page.locator('.verse-quote > span')).toHaveText([book[304]!.line1, book[304]!.line2])
     await page.getByLabel('Explanation language').selectOption('ta')
     await expect(page.getByText('சோதனை விளக்கம்')).toBeVisible()

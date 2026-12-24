@@ -1,6 +1,28 @@
 # ThiruVoice · Milestone 5D · 20 December 2026
 
-**Offline preparation complete. Stop before remote inference.** No Wrangler login, remote configuration, AI requests, deployment, paid activation or push. Both checked-in configs lack AI bindings. Production remains off. No editorial changes.
+### Cloudflare integration — 24 December 2026
+
+The explanation deadline is now 8 seconds on the Worker and 9 in the browser. Suggestions retain 2 and 3 seconds. A simulated 3550 ms explanation passed the browser and Worker checks with an isolated synthetic approved guide. All 111 unit tests, type and data checks, build and production browser audit passed after removing the pilot goal ID and draft phrase from release assets. The empty review ledger and manifest remain unchanged.
+
+The app and trial share Gemma request settings. The default config stays off. Wrangler parsed the inactive Gemma example. TypeScript, Vite build, 51 focused Worker tests and the browser test using a synthetic release and mock AI passed. Both Wrangler smoke cases reported success, with runner shutdown unconfirmed.
+
+After user-started Wrangler setup, the offline server returned disabled without inference. The isolated trial now exposes GET /trial/ready to check binding presence without inference. With the binding confirmed, one authorized English Gemma case (0) passed validation. HTTP 200, 3550 ms total, 3454 ms binding, 362 input and 110 output tokens, estimated 6.291 neurons. This exceeded the previous app deadlines. One sample cannot establish typical latency or quality. Production has zero approved entries and remains disabled. No deployment.
+
+### English-first matching — 24 December 2026
+
+Prioritize English text interactions across the project. Defer multilingual expansion. Generic requests for calm need supporting context before matching anger. English examples and anger advice no longer depend on the original mixed-language demo or a joke. The prototype hides unrelated choices for unsupported questions. Try “I feel nervous about an upcoming exam. How can I stay calm?” from Home and after Feeling angry. Both returned no match in Chrome. All 24 ask tests passed. Matching uses local rules with limited coverage. No model inference or full evaluation.
+
+### Local prototype — 24 December 2026
+
+Run `npm.cmd run prototype` from this checkout and open http://localhost:5173/. The app labels draft guidance, hides online controls and returns the local answer for any online request. Chrome smoke check passed for “I snapped at a friend. How can I make it right?” (129), Clear session and lookup by number (1330). No API or external page requests observed. Live AI and production were not tested.
+
+### Local backend update — 24 December 2026
+
+Gemma now requires intent and a verbatim question excerpt in one generation pass. The Worker strips both fields before returning guidance. SEA-LION retains its three-field contract. Offline checks passed (104 tests, TypeScript and diff checks). Mock responses verify rejection of the previous untagged answer, but copied text cannot prove relevance. Live override behavior remains unverified. No inference or deployment in this change.
+
+### Historical baseline from 20 December 2026
+
+At that point, offline preparation was complete. Neither default config had AI bindings. Production was off.
 
 - [Comparison and setup](worker/GENERATION.md) cover the official model IDs, synchronous schemas, free limits, paired ordering, scoring and stop conditions. First confirm Workers Free and remaining daily neurons privately in the Cloudflare dashboard. Account access remains unverified. Wait for separate authorization before sending any case.
 - Run `npm run trial:plan` without arguments. The offline matrix covers English, Tamil, Tanglish, mixed script and two controls for each model. One verse and six fictional cases per model can only support a smoke test. Relevance, literary accuracy, naturalness, hallucinations, real latency and actual quota use are pending.

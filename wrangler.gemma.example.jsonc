@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Inactive example. Using this configuration can make real Workers AI requests.
+  "name": "thiruvoice-gemma",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": { "binding": "AI" },
+  "vars": { "PERSONALISATION_PROVIDER": "off", "GENERATION_MODEL": "gemma" },
+  "ratelimits": [{
+    "name": "ASK_LIMIT",
+    "namespace_id": "5103",
+    "simple": { "limit": 10, "period": 60 }
+  }],
+  "observability": { "enabled": false }
+}
