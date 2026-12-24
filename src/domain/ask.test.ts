@@ -79,9 +79,33 @@ it('looks up original Tamil across the entire book including decomposed and cros
 it('counts distinct, nonoverlapping signals and ignores incidental substrings', () => {
   expect(rank('KOBAM kovama கோபம்')[0]?.score).toBe(1)
   expect(rank('naan thappa pesiten')[0]?.score).toBe(5)
-  expect(rank('stay calm')[0]?.score).toBe(3)
+  expect(rank('stay calm')).toEqual([])
   expect(rank('my wifi signal is weak')).toEqual([])
   expect(rank('angerless coworker')).toEqual([])
+})
+
+it('does not treat general stress as anger, even after a heated exchange', async () => {
+  const prior = { previousVerseId: 305, previousGoal: 'cool-down' } as const
+  for (const text of [
+    'I feel nervous about an upcoming exam. How can I stay calm?',
+    'I am not really angry, just anxious. How do I calm down?',
+    'How can I cool down before my interview?',
+  ]) {
+    for (const context of [{}, prior]) {
+      expect(await ask({ ...context, text, replyLanguage: 'en' })).toMatchObject({ kind: 'noMatch' })
+    }
+  }
+  expect(await ask({ ...prior, text: 'How can I stay calm?', replyLanguage: 'en' })).toMatchObject({ verseId: 305 })
+})
+
+it.each([
+  ['I am livid. How can I calm down?', 305],
+  ['I am no longer furious, just lonely.', 786],
+  ['I am anxious that I might fail my exam.', 611],
+  ['I failed my exam.', 619],
+  ['I feel envious of my friend.', 163],
+])('recognises English emotional cues in %s', async (text, verseId) => {
+  expect(await ask({ text, replyLanguage: 'en' })).toMatchObject({ kind: 'answer', verseId })
 })
 
 it('only carries context for real follow-ups and respects new goals', async () => {

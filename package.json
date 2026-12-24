@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host localhost",
+    "prototype": "vite --host localhost --mode prototype",
     "dev:worker": "wrangler dev --local --ip 127.0.0.1 --port 8787 --log-level error",
     "test:worker": "playwright test --config worker/playwright.config.ts",
     "typecheck": "tsc --noEmit",

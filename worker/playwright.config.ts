@@ -3,7 +3,7 @@ import { defineConfig } from '@playwright/test'
 const baseURL = 'http://127.0.0.1:8787'
 export default defineConfig({
   testMatch: 'smoke.spec.ts',
-  use: { baseURL },
+  use: { baseURL, channel: process.env.TEST_BROWSER_CHANNEL || undefined },
   webServer: [{
     command: 'npm run dev:worker',
     cwd: process.cwd(),

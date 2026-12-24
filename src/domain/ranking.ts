@@ -17,6 +17,9 @@ const synonyms: Record<string, readonly string[]> = {
   'பயம்': ['பயத்தால்', 'பயமாக', 'பயமா'],
   'தோல்வி': ['தோல்வியை', 'தோல்விக்கு'],
   fail: ['failed', 'failing'],
+  furious: ['livid', 'enraged', 'irate'],
+  jealous: ['envious'],
+  nervous: ['anxious', 'worried', 'afraid', 'scared', 'terrified'],
   'vaazhkai': ['valkai', 'vazhkai', 'vaalkai', 'vazhkaila'],
   podhum: ['pothum'],
 }
@@ -54,22 +57,36 @@ export function createSearch(topics: readonly Topic[], choices: readonly FollowU
 
   function rank(text: string, previous?: Topic) {
     const clean = canonical(text)
-      .replace(/\b(?:not|never|isn t) (?:really |feeling )?(?:angry|mad|furious|embarrassed|jealous|lonely|poraamai)\b/g, ' ')
+      .replace(/\b(?:not|never|isn t|no longer|don t feel) (?:(?:really|feeling|so|very|that) )*(?:angry|mad|furious|fuming|embarrassed|jealous|lonely|nervous|poraamai)\b/g, ' ')
       .replace(/\b(?:angry|lonely|poraamai) (?:illa|illai|இல்லை|இல்ல)(?= |$)/g, ' ')
-      .replace(/\b(?:i m |i am |so |really )?(?:scared|afraid|worried) (?:that )?i (?:will|ll|might) fail\b/g, 'fear of failure')
+      // Distinguish anticipating failure from reporting a setback.
+      .replace(/\b(?:nervous (?:that )?i (?:will|ll|might|could)|nervous (?:about|of)|what if i) fail\b/g, 'fear of failure')
       .replace(/\s+/g, ' ').trim()
+    // Wanting calm alone doesn't imply anger. Only short continuations inherit it.
+    const calmFollowUp = previous?.group === 'anger' && /^(?:how (?:do|can) i )?(?:stay calm|calm down|cool down)$/.test(clean)
+    const conflict = /\b(?:mocked|teased|insulted|argument|arguing)\b/.test(clean) ||
+      (import.meta.env?.DEV && /\bmade fun of me\b/.test(clean))
     const follow = continuation.test(clean) || reply.test(clean)
     const repeats = contextOnly.test(clean)
     return index.map(({ topic, rules }) => {
       let remaining = ' ' + clean + ' '
       let score = 0
       let explicit = false
+      let wantsCalm = false
       for (const [key, weight] of rules) {
         if (!remaining.includes(' ' + key + ' ')) continue
+        if (topic.group === 'anger' && ['stay calm', 'calm down', 'cool down'].includes(key)) {
+          wantsCalm = true
+          continue
+        }
         // Consume the span so a phrase and its nested aliases cannot both score.
         remaining = remaining.replaceAll(' ' + key + ' ', ' | ')
         score += weight
         if (weight === 3) explicit = true
+      }
+      if (wantsCalm && (score > 0 || conflict || calmFollowUp)) {
+        score += 3
+        explicit = true
       }
       if (import.meta.env?.DEV && topic.id === 'repeated-ridicule' && repeats) {
         score = previous && ['anger', 'ridicule'].includes(previous.group) ? 5 : 0

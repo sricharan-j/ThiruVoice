@@ -1,8 +1,8 @@
 import type { FollowUp, Guide, GuideId } from './contracts'
 
 export const examples = [
-  { label: 'A hurtful joke', text: 'Avan ellar munadiyum enna kalaichan. Semma kovama irukku.' },
-  { label: 'Feeling angry', text: 'எனக்குக் கோபமாக இருக்கு. என்ன செய்வது?' },
+  { label: 'A hurtful joke', text: 'My friend mocked me and I am angry.' },
+  { label: 'Feeling angry', text: 'I am losing my temper. How can I calm down?' },
   { label: 'I snapped back', text: 'I snapped at a friend. How can I make it right?' },
 ] as const
 
@@ -40,15 +40,15 @@ function createGuides(): Pilot {
       verseId: 305,
       goal: 'cool-down',
       title: 'Before you reply',
-      examples: [examples[1].text, 'I’m about to send something harsh.'],
+      examples: ['எனக்குக் கோபமாக இருக்கு. என்ன செய்வது?', 'I’m about to send something harsh.'],
       aliases: ['angry', 'anger', 'furious', 'mad at', 'something harsh', 'cool down', 'kovam', 'kovama', 'kobam', 'kobama', 'கோபம்', 'கோபமாக', 'கோபத்தை', 'சினம்'],
       meaning: meanings.anger,
       application: {
-        en: 'Put your phone down for a minute before you send anything. Then tell your friend what hurt and what you want them to stop doing.',
+        en: 'Pause before you respond. Give yourself a minute to decide what you want to say without letting anger choose your words.',
         ta: 'பதில் அனுப்புவதற்கு முன் கைப்பேசியை ஒரு நிமிடம் கீழே வை. பிறகு எது உன்னைக் காயப்படுத்தியது, எதை நிறுத்த வேண்டும் என்று நண்பரிடம் சொல்.',
       },
       nextStep: {
-        en: 'That joke hurt. Please don’t bring it up in front of everyone again.',
+        en: 'I need a moment to cool down. Can we talk about this in a few minutes?',
         ta: 'அந்தக் கிண்டல் என்னைக் காயப்படுத்தியது. இனிமேல் எல்லார் முன்னாடியும் அப்படிப் பேசாதே.',
         tanglish: 'Nee apdi sonnadhu hurt aachu. Inime ellar munnadiyum apdi pesa vendam, seriyaa?',
       },

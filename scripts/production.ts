@@ -29,7 +29,7 @@ for (const phrase of [
 
 const server = await preview({ preview: { host: 'localhost', port: 0, open: false } })
 try {
-  const browser = await chromium.launch()
+  const browser = await chromium.launch({ channel: process.env.TEST_BROWSER_CHANNEL || undefined })
   try {
     const page = await browser.newPage()
     const errors: Error[] = []

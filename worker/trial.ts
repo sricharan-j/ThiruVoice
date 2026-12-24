@@ -44,8 +44,7 @@ function measure(ai: Binding, model: Model, metrics: Headers): Binding {
       if (name !== models[model]) throw Error('Unexpected trial model')
       const start = Date.now()
       try {
-        const result = await ai.run(name, model === 'gemma'
-          ? { ...payload, chat_template_kwargs: { enable_thinking: false } } : payload, options)
+        const result = await ai.run(name, payload, options)
         const counts = usage.safeParse(result).data?.usage
         if (counts) {
           const [input, output] = rates[model]
@@ -70,6 +69,10 @@ const app = createWorker([fixture], mock, 15000)
 export default {
   async fetch(request: Request, env: Parameters<typeof app.fetch>[1]) {
     const url = new URL(request.url)
+    // Check the local binding before spending an authorized inference request.
+    if (request.method === 'GET' && url.href === 'http://127.0.0.1:8790/trial/ready') {
+      return Response.json({ bound: !!env.AI }, { headers: { 'Cache-Control': 'no-store' } })
+    }
     const match = /^\/trial\/(gemma|seaLion)\/([0-5])$/.exec(url.pathname)
     if (!match || url.origin !== 'http://127.0.0.1:8790' || request.method !== 'POST' ||
         request.headers.get('Origin') !== url.origin || request.headers.get('X-Synthetic-Trial') !== 'once' ||
